@@ -4,7 +4,7 @@ This tool takes one image and produces the **Probability Density Function(PDF)**
 
 For the Examples we will use the image:
 
-[https://user-images.githubusercontent.com/30638707/116207309-06dfae00-a740-11eb-9bdb-f67faa227a4c.jpg]
+[[https://user-images.githubusercontent.com/30638707/116207309-06dfae00-a740-11eb-9bdb-f67faa227a4c.jpg]]
 
 On top of the graphs there are three check buttons, one for each channel, so you can observe any combination of channels you prefer. Even just one channel if you want it to.
 
