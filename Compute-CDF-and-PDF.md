@@ -6,5 +6,7 @@ On top of the graphs there are three check buttons, one for each channel, so you
 
 [[https://user-images.githubusercontent.com/30638707/116203375-eb72a400-a73b-11eb-8a56-9f9c3d7aaad4.gif]]
 
+Both axes are linked so if you zoom on one side, you'll zoom in the other graph as well in the same area of the ordinate axes. 
+
 [[https://user-images.githubusercontent.com/30638707/116205474-1a8a1500-a73e-11eb-9a35-5c99c697ec53.gif]]
 
