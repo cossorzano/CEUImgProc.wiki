@@ -19,4 +19,4 @@ Both axes are linked so if you zoom on one side, you'll zoom in the other graph 
 
 To compute the Probability Density Function of an image you need to calculate first the histogram of said image and then divide the amount of pixels of each intensity by the total number of pixels of the image. The function to describe this is:
 
-> ![\Large PDF_I=\sum{h_I_k(g)}](https://latex.codecogs.com/svg.latex?x%3D%5Cfrac%7B-b%5Cpm%5Csqrt%7Bb%5E2-4ac%7D%7D%7B2a%7D)
+> ![\Large PDF_I=\sum{h_I_k(g)}](https://latex.codecogs.com/svg.image?PDF(g)=\frac{H_I(g)}{R*C}&space;" title="PDF(g)=\frac{H_I(g)}{R*C} )
