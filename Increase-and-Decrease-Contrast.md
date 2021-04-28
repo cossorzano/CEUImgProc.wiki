@@ -9,3 +9,5 @@ The tool is divided in four main regions:
 - Image frame: Where the changes in the image are shown.
 - Warnings advices: Where warnings are shown in case of the sliders values were in wrong position.
 - Export button: to export the image to other frame to save it or do other operations with it. 
+
+![Tool video demostration](https://github.com/bermejo4/VideosCeuImageProc/blob/main/DecreaseIncreaseContrast.gif)
