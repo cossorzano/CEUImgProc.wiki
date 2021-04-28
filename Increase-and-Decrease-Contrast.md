@@ -10,4 +10,8 @@ The tool is divided in four main regions:
 - Warnings advices: Where warnings are shown in case of the sliders values were in wrong position.
 - Export button: to export the image to other frame to save it or do other operations with it. 
 
+The formula applied to make the contrast transformation is: 
+<div align="center"><img src="https://github.com/bermejo4/VideosCeuImageProc/blob/main/ContrastFormula" alt="PContrast Formula" width="500"/></div>
+
+This is a demo of how this tool works:
 ![Tool video demostration](https://github.com/bermejo4/VideosCeuImageProc/blob/main/DecreaseIncreaseContrast.gif)
