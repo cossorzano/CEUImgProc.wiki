@@ -7,5 +7,4 @@ The tool consists in three main parts:
 - Slider: Depending on the position of the slider the pixelization level is higher or lower. 
 - 'View Pixel Region' button: To view the pixel region of the image, that means, if the cross is pointer of one pixel, the value of this pixel and their neighbors is shown in other frame. If the cross grows we can observe the quantity of pixels that form part of a block of the pixelated image.  
  
-
-![Pixelation Tool Demostration](https://github.com/bermejo4/VideosCeuImageProc/blob/main/Pixelization.gif)
+<div align="center"><img src="https://github.com/bermejo4/VideosCeuImageProc/blob/main/Pixelization.gif" alt="Pixelization" width="500"/>
