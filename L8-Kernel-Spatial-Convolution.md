@@ -4,6 +4,6 @@ This application with generate a random image of 5x5 pixels. The values of each 
 
 The demonstration has two modes:
 
-> Manual: You have to click the "Manual" button on the bottom right to move on to the next step of the demonstration.
-> Automatic: By checking the "Auto" box on the bottom right, the steps will be done automatically. It takes a few seconds to start. You can control the speed at which the next step happens with the slide bar on the left.
+* Manual: You have to click the "Manual" button on the bottom right to move on to the next step of the demonstration.
+* Automatic: By checking the "Auto" box on the bottom right, the steps will be done automatically. It takes a few seconds to start. You can control the speed at which the next step happens with the slide bar on the left.
  
