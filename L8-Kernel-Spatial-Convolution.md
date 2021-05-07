@@ -35,3 +35,6 @@ Once we click again on "Manual", the next step carries on, moving the kernel to 
 
 Spatial Convolution Effects vary greatly depending on the kernel used. But overall their effect is to smooth out images. This is turn can produce a loss of details. 
 
+I consider it important to notice how the image resulting from the convolution has less pixels than the one we started with. 5x5 becomes 3x3 with a kernel of 3x3.
+
+The rule for this is: output_size = input_size 
