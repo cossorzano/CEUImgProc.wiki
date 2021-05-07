@@ -37,4 +37,3 @@ Spatial Convolution Effects vary greatly depending on the kernel used. But overa
 
 I consider it important to notice how the image resulting from the convolution has less pixels than the one we started with. 5x5 becomes 3x3 with a kernel of 3x3.
 
-The rule for this is: output_size = input_size 
