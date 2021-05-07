@@ -1,0 +1,1 @@
+This application is meant to demonstrate how spatial convolution works, giving you the chance to test with several kernels. 
