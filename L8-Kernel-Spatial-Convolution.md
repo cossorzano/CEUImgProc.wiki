@@ -19,17 +19,17 @@ A spatial convolution is done by placing the kernel on top of the picture, and t
 
 First of all, we choose a kernel:
 
-<<GIF_1>>
+[[https://user-images.githubusercontent.com/30638707/117476797-89951400-af5d-11eb-9933-f9454437d897.gif]]
 
 Then we click on Manual. As we can see several things light up and change:
 
-[](https://user-images.githubusercontent.com/30638707/117476776-8437c980-af5d-11eb-8b8b-9b3bec9359e4.gif)
+[[https://user-images.githubusercontent.com/30638707/117476776-8437c980-af5d-11eb-8b8b-9b3bec9359e4.gif)]]
 
 On the Image Matrix, the one on the left, we see the first 3x3 light up with the same colours of the kernel ( below it ). On it's right, we see the "Kernel times Image" matrix, which gives us the result of multiplying the position of the kernel by the pixel of the image it is over it. Another representation is underneath it in the calculus area. At the bottom of this area is the sum of all these results, which, once scaled (so that we get a value between 0 and 255), is then introduced in the position of the output image where the center of the kernel is. This is what we see in yellow on the output matrix, seen on the right. Below it, we can see that the output preview image now has a new pixel, the one we just created. 
 
 Once we click again on "Manual", the next step carries on, moving the kernel to the right. Once the kernel can be moved more to the right, it will move once down, and go back to the left. Repeating this until it has gone through all possible pixels. As it does so, the new image will be created.
 
-<<GIF_3>>
+[[https://user-images.githubusercontent.com/30638707/117476802-8a2daa80-af5d-11eb-9e28-c8ddcab8d102.gif]]
 
 ## Spatial Convolution Effects
 
