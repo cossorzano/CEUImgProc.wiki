@@ -9,7 +9,7 @@ It returns the images of the Hue, Saturation and Value in the same figure. Addit
 
 Moving on to the second button, it shows also in a fourth division window figure the Red, Blue, Green images as the RGB, which is the same as the original image choosen.
 
-<div align="right"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/RGBrepresentation_mmsan.jpg" alt="HSV Conversion Figure" width= 400"/></div>
+<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/RGBmenu_mmsan.jpg" alt="RGB representation Figure" width= 700"/></div>
 
 Implementing this tool there were some important factors to consider:
 - Some already comented as the HSV representation which is RGB interpreted
