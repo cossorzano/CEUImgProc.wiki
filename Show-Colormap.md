@@ -11,4 +11,5 @@ The preview of how the show colormap app works are attached below:
 -The original image uploaded (for this example): 
 
 
-
+-The video illustrates how the callback function works:
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/gif-showcolormap-ApicellaGabriela.gif)
