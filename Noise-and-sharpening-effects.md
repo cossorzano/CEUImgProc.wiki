@@ -4,7 +4,7 @@ We can select:
 1. Just add noise to the image
 2. Produce sharpening to the image
 3. Add noise to the image and sharpen the noisy image
-![](file:///Users/claudia/Desktop/app.png)
+
 
 If we select the option of just add to the image we can also select the type of noise that we are adding:
 1. Gaussian noise
