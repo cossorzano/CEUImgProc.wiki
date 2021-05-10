@@ -20,3 +20,6 @@ The preview of how the show colormap app works are attached below:
 
 -The updated image with the pixels transformed into white:
 
+
+
+![Image transformed](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/showColormaptransformed.PNG)
