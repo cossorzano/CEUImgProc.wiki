@@ -15,7 +15,7 @@ Key points:
 
 ## CeuL9_GaussianFilterApp
 This practice consists in the creation of Gaussian Filter for image processing purposes following its mathematical expression in 2D space:  
-![2D Gaussian filter formula](https://www.google.com/url?sa=i&url=https%3A%2F%2Fimgsimon.blogspot.com%2Fp%2Fo-mnie.html%3Fview%3Dsnapshot&psig=AOvVaw3_VPuew3Pxh4V1ro5Rv2ZZ&ust=1620761008797000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCOjhvr7rv_ACFQAAAAAdAAAAABAJ)
+![2D Gaussian filter formula](https://patentimages.storage.googleapis.com/WO2010053874A1/imgf000014_0001.png)
 The low-pass, high-pass and band-pass gaussian filters are implemented in this application in order to filter a given image with the three different filter types, plus, the module and the phase of the impulse response of the filter are plotted with also its Power spectrum corresponding to a selected sigma value.
 Key points:
 * The original image selected is shown next to the field for the filtered image for comparison purposes.
