@@ -14,13 +14,32 @@ Key points:
 * In _PSD_, the user can select what representation of the filter power spectrum he wants: absolute or logarithmic.
 * The Filtered image is restored for every parameter change while changing the Tab choice, as does the plots.
 * The application has the feature to export the obtained image to another window.
-* However, the plots only show the impulse response in function of the number of samples. Frequencies can also be represented in a future. 
+* However, the plots only show the impulse response in function of the number of samples. Frequencies can also be represented in a future.
 
+
+### LOW-PASS FILTER
 When the low-pass filter is selected, the original image is blurred and when the sigma value increases, the filtered image is more blurred. 
- ![](https://github.com/cossorzano/CEUImgProc/blob/f1f8a32f61db90e46989c54765affc43667198e8/wikiImages/GaussFiltPSD.jpg)
 
+PSD FEATURES
+
+![](https://github.com/cossorzano/CEUImgProc/blob/a407d4d83a1329a5e9a5a7198ad1d147907c1096/wikiImages/LOWGaussFiltPSD.jpg)
+
+
+IMAGE COMPARISON
+
+![](https://github.com/cossorzano/CEUImgProc/blob/a407d4d83a1329a5e9a5a7198ad1d147907c1096/wikiImages/LOWGaussFiltComparison.jpg)
+
+### HIGH-PASS FILTER
 In another hand, when the high-pass filter is selected, it is computing the inverse of the low-pass filter (High = 1 – Low). With this in mind it is clear that the image must show a black and white image corresponding to the high frequency values in the image.
 
+### BAND-PASS FILTER
 Finally, for computing the band-pass filter image zero-padding has been applied to the 2D Fourier Transform of the gray image. Then the formula of the filter in real time is obtained from creating two low-pass filters with the cutting frequencies specified on parameters (wlow and whigh) and creating a high-pass filter (h3) with one of the filters. At last step the convolution of the other low-pass filter and the high-pass filter is done. In order to obtain the filtered image, the band-pass filter needs to be convolved with the centered zero-padded Fourier transform of the image and invert the processes until the real filtrated image is obtained. It will show a black and white image corresponding to the desired frequencies.
+
+PSD FEATURES:
+
+![](https://github.com/cossorzano/CEUImgProc/blob/f1f8a32f61db90e46989c54765affc43667198e8/wikiImages/GaussFiltPSD.jpg)
+
+
+IMAGE COMPARISON:
 
 ![](https://github.com/cossorzano/CEUImgProc/blob/f1f8a32f61db90e46989c54765affc43667198e8/wikiImages/GaussFiltComparison.jpg)
