@@ -18,6 +18,8 @@ Once the pixel is selected the following information will be displayed:
 
 (5) The pixel will be displayed.
 
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/inspectPixelValues3.jpg)
+
 
 
 
