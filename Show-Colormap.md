@@ -10,6 +10,8 @@ There is a call back function known as colormapTableCellSelection, this function
 The preview of how the show colormap app works are attached below:
 
 -The original image uploaded (for this example): 
+
+
 ![Original image](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/flourescence%20github.PNG)
 
 
