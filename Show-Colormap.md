@@ -8,8 +8,13 @@ app.map=[(1:size(app.map,1))' app.map]; This generates a 1 row by 255 element ve
 There is a call back function known as colormapTableCellSelection, this function consists of whenever an index number of the table is selected, those pixels that represent the intensity values of the are going to become white. 
 
 The preview of how the show colormap app works are attached below:
+
 -The original image uploaded (for this example): 
+![Original image](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/flourescence%20github.PNG)
 
 
 -The video illustrates how the callback function works:
-![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/gif-showcolormap-ApicellaGabriela.gif)
+![Callback function](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/gif-showcolormap-ApicellaGabriela.gif)
+
+-The updated image with the pixels transformed into white:
+
