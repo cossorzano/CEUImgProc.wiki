@@ -18,4 +18,4 @@ If we select the option of sharpening the image we can select the sharpen amount
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/sharpen.gif)
 
 If we select the option of add noise and then sharpen the image we can select the type of noise and also the amount of sharpening that we are computing.
-
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/sharpenNoise.gif)
