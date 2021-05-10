@@ -9,9 +9,13 @@ Once inside the application, the user must select a pixel (row and column) by mo
 Once the pixel is selected the following information will be displayed:
 
 (1) The row selected.
+
 (2) The column selected.
+
 (3) The values of the three channels (R,G,B).
+
 (4) The gray value.
+
 (5) The pixel will be displayed.
 
 
