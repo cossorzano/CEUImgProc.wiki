@@ -8,9 +8,9 @@ Key points:
 * A RGB image is converted to a gray image.
 * A gray pixel histogram distribution is given to facilitate the interval choices.
 * Two sliders help to select the interval limits, where:
-           1. Slider for the minimum value must be restored if the minimum > maximum.
-           2. Slider for the maximum value is unable while the minimum value is not specified.
-           3. If _minimum > maximum_, a message is shown, and the sliders are restored to default values.
+1. Slider for the minimum value must be restored if the minimum > maximum.
+2. Slider for the maximum value is unable while the minimum value is not specified.
+3. If _minimum > maximum_, a message is shown, and the sliders are restored to default values.
 
 ![](https://github.com/cossorzano/CEUImgProc/blob/7250fd209fa31869ebce437e33cbe8eb3a9c7bb6/wikiImages/intervalValues.jpg)
 
