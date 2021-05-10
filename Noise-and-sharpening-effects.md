@@ -1,4 +1,4 @@
-With this program we can see the effect of adding noise on an image, the sharpening of an image the effect of produce sharpening to a noisy image.
+With this program we can see the effect of adding noise on an image, the sharpening of an image and the effect that produces sharpening a noisy image.
 
 We can select:
 1. Just add noise to the image
