@@ -4,7 +4,6 @@ This tool takes an image and allows the user choosing between two options:
 The first button: Ables the user performs the HSV Conversion, which implements the matlab function (rgb2hsv).
 It returns the images of the Hue, Saturation and Value in the same figure. Additionally filling the fourth position of the figure window is the HSV image (interpreted in RGB).  
 
-![Tool execution](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/HSVconversion_mmsan.gif)
 
 <div align="right"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/HSVConversion_mmsan.jpg" alt="HSV Conversion Figure" width= 400"/></div>
 
