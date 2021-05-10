@@ -4,5 +4,5 @@ This tool allows to obtain the value of the different pixels of the image:
 
 Once inside the application, the user must select a pixel (row and column) by moving the sliders.
 
-https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/InspectPixelValues2.gif
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/InspectPixelValues2.gif)
 
