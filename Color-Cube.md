@@ -1,6 +1,6 @@
 This practice shows to the user automatically the color cube in 3D with thee possibly of rotation, in order to see all the shades and faces of the cube. 
 
-                               ![colorCube](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/color_cube.gif)
+![colorCube](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/color_cube.gif)
 
 
 To do that: the six different faces of the cube has been defined as vectors with the corresponding coordinates. A vector for each color must be also be defined, to specify the exact color for each vertex of the cube(blue, red, green, white, black, cyan, yellow, magenta) with the use of the function zeros to create a 3D array. 
@@ -13,6 +13,6 @@ In the design view, there are other buttons; enabling the user several options:
 
 To define the new plane on that specific  value, a matrix called vertices, has been created, where I put the value of c at the corresponding coordinate for each color channel. As we have 3 values, the new plane forms a triangle inside the color cube. To visualise the polygonal, the function patch has been used. For this function, we need to specify the coordinates of the polygon and the color of it (the matrix in this case will be the new color for that plane). To make clearer the visualisation of the plane, it is plotted in a 3D grid.
 
-                         ![RGB](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/rgb.png)
+![RGB](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/rgb.png)
 
 * The user can also introduce different values for each color channel (r, g and b), and the resulting plane will be shown with the corresponding color shade for that values. The function patch has also been used to visualise the new plane in 3D with the new color resulting from the combination of the red, green and blue channels. The new color, we will be one of the the shades of the color cube since every color on the planar surface is a combination of r+g+b. 
