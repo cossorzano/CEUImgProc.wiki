@@ -17,6 +17,7 @@ For this convolution, we need to follow 4 different steps.
 
 When you access to L8. Spatial Convolution by Shifting Multiply and add, you can visualice two images. The one that is on the left is the original and the right one the output of the convolution. Moreover there is a drop down where you can choose one kernel, you have predefined 16 different kernels, but you could also chose to have a random one of either size 3x3, 5x5 or 7x7. This size can be chosen in the slider that appears with this option. 
 This slider will appear as well in the first option, NxN blur. This slider is able to adapt to the nearest value when you click between two limits.
+Finally, if you want to export the final image, you can push the button "Export".
 
 **Video of the app**
 
