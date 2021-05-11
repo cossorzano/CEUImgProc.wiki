@@ -3,6 +3,8 @@ This practice shows to the user automatically the color cube in 3D with thee pos
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/color_cube.gif" alt="Color cube" width= 350"/></div>
 
 
+***
+
 
 To do that: the six different faces of the cube has been defined as vectors with the corresponding coordinates. A vector for each color must be also be defined, to specify the exact color for each vertex of the cube(blue, red, green, white, black, cyan, yellow, magenta) with the use of the function zeros to create a 3D array. 
 
