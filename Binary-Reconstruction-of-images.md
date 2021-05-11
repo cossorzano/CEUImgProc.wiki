@@ -17,9 +17,10 @@ The steps of the binary reconstruction algorithm are shown in a mathematical way
 
 
 Binary reconstruction App representation:
+
 -The original image:
 
-<div align="center"><img src="(https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/binReconstruction%20image.jpg" alt=" " width= 300"/></div>
+<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/binReconstruction%20image.jpg" alt="Original image " width= 300"/></div>
 
 -the noisy image generation (video):
 
