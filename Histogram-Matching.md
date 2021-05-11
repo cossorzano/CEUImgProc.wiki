@@ -60,7 +60,7 @@ _Outputs_
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/1CDF.png)
 
 
-**Function to compute a Look Up Table from CDF ** 
+**Function to compute a Look Up Table from CDF** 
 
 _Inputs_
 
