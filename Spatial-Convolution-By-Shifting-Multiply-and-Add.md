@@ -2,9 +2,13 @@
 
 
 For this convolution, we need to follow 4 different steps.
+
 1. Make a copy of the image for each element in the kernel
+
 2. Each copy is shifted relative to the original by the displacement of it's associated kernel element
+
 3. Multiply each copy by the value of it's associated kernel element
+
 4. Sum all the copies shifted and multiplied. 
 
 
@@ -36,7 +40,9 @@ _Explanation_
 _Inputs_
 
 --> I- Input image
+
 --> deltax- this is given by the for loop in the function operat, is the movement of the image in the x axis
+
 --> delta- this is given by the for loop in the function operat, is the movement of the image in the y axis
 
 _Outputs_
@@ -51,4 +57,5 @@ _Explanation_
 _Inputs_
 
 --> I- is the copied image
+
 --> value- The associated kernel element for this copied image define in the operat()
