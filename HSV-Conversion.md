@@ -1,4 +1,4 @@
-## Tool that performs a HSV conversion and represents RGB images
+## Tool that performs an HSV conversion and represents RGB images
 This tool takes an image and allows the user choosing between two options:
 
 The first button: Ables the user performs the HSV Conversion, which implements the matlab function (rgb2hsv).
