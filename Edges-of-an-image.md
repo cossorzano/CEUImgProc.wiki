@@ -8,8 +8,8 @@ For the x direction and the y direction, the sobel mask is computed for each dir
 Gx is defined as the derivative in the x-direction; obtained by subtracting  the first row from the third row using the mask.
 Gy, is defined, as well, as the derivative in the y-direction; obtained by subtracting  the first row from the third row using the mask.
 
-<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/formula_sobel.png" alt=" " width= 300"/></div>
------
+<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/formula_sobel.png" alt=" " width= 100"/></div>
+
 
 
 The edge detected image can be obtained from the sobel gradient by using a threshold value, of 100 in this case. If the sobel gradient values are lesser than the threshold value, then it is replaced with the threshold value. 
