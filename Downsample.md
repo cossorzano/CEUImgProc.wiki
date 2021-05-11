@@ -12,11 +12,46 @@ Among the settings for the design of the filter, the one implemented has been Ga
 
 For the correct performance of the application, the user should specify two parameters: the downsampling factor and sigma.
 
-The _downsampling factor_ is usually an integer or a rational fraction (> 1). This factor will either multiply the sampling time or, similarly, divide the sampling rate.
+The _downsampling factor_ is usually an integer or a rational fraction. This factor will either multiply the sampling time or, similarly, divide the sampling rate.
 
 Additionally, the second parameter, being _sigma_, represents the standard deviation of the 2-D Gaussian smoothing kernel. This parameter has been selected to be user-specified as its value is application-dependent and ,moreover, it is interesting to study its impact on the changes in the image's behavior. 
 
+```diff
++ Both the downsampling factor and sigma must be equal or greater than 1.
+
+```
+
+Once the two parameters have been specified and the execute button is pressed the resulting images will appear on the screen. Within the displays we will find 3 different images: downsampled image without anti-aliasing filter, downsampled image with anti-aliasing filter type I  and downsampled image with anti-aliasing filter type II. The difference between the two utilized filters will be explained in the next section.
+
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/downGif.gif)
+
+Let's have a closer look at the effect of sigma's value. The more we increase the standard deviation, the wider the kernel will be, leading to a more blurred image. An extremely large value will blur the image in such a way that features from the original image might be unrecognizable. 
+
+The previous explanation regarding _sigma_ is exemplified in the following image: 
+
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/sigmaDowns.png)
 
 ### MATLAB's code
 
-Standard deviation of the Gaussian distribution, specified as a positive number or a 2-element vector of positive numbers.
+Firstly, the size of the columns and rows of the image is calculated. Now that the original dimensions are known the sampling modifications can be applied to those. 
+
+            R=size(I,1);
+            C=size(I,2);
+
+In this first section the image will be downsampled directly without making use of a filter.
+            
+            factor= app.Minimumfactorvalue1Spinner.Value;            
+            down1 = I(1:factor:R,1:factor:C, :);
+             
+The next stage will downsample the image by using a Gaussian filter that will preserve the low-frequencies of the input image. The standard deviation, also known as sigma, is a 2-element vector of positive numbers.            
+            
+            sigma= [app.Minimumsigmavalue1Spinner.Value, app.Minimumsigmavalue1Spinner.Value];
+            B = imgaussfilt(I,sigma);
+            down2 = B(1:factor:R,1:factor:C, :);
+
+The final approach has been to employ the MATLAB function "_imresize_". This function allows for downsampling by indicating the respective factor and method used. In this case, we are using a box-shaped Interpolation Kernel to avoid anti-aliasing. 
+            
+            factor2= 1/factor;
+            down3 = imresize(I,factor2,'box', 'Antialiasing', true);
+           
+            
