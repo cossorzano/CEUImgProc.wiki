@@ -24,7 +24,7 @@ https://youtu.be/Yo2FTh0dr5k
 
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/ezgif.com-crop.gif)
 
-![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/3.gif)
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/2v.gif)
 
 
 **THE CODE**
