@@ -8,7 +8,7 @@ For the x direction and the y direction, the sobel mask is computed for each dir
 Gx is defined as the derivative in the x-direction; obtained by subtracting  the first row from the third row using the mask.
 Gy, is defined, as well, as the derivative in the y-direction; obtained by subtracting  the first row from the third row using the mask.
 
-
+<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/formula_sobel.png" alt=" " width= 300"/></div>
 -----
 
 
