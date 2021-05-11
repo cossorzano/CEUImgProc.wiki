@@ -1,4 +1,4 @@
-     **THEORY**
+**THEORY**
 
 Histogram Matching is a method used to restore degraded images using other images taken in the same scene but with the original or better colors. 
 It remap the degraded image I, so that it has, as closely as possible, the same histogram as the target image J. 
@@ -15,7 +15,8 @@ The histogram matching can be done in 3 different ways:
 * Luminance to Band ---> The luminance of the input image make the histogram matching with red, green and blue channels of J.
 
 
-     **THE PROGRAM**
+
+**THE PROGRAM**
 
 When you access to L4. HistogramMatching, you have to chose your target image that has been loaded before. Then pick one of the three possible ways of computing the histogram matching, and pulse the Execute button.
 
@@ -27,4 +28,6 @@ https://www.youtube.com/watch?v=xmhYNL103NY
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/4v.gif)
 
 
-     **THE CODE**
+
+
+**THE CODE**
