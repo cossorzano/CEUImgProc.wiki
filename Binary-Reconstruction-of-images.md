@@ -25,6 +25,9 @@ Binary reconstruction App representation:
 
 -the noisy image generation (video):
 
+
+![reconstruction](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/reconstructionobtention.gif)
+
 -The noisy image obtained:
 
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/noisy%20image.PNG" alt="Noisy image " width= 300"/></div>
