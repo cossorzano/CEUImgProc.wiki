@@ -38,6 +38,7 @@ Firstly, the size of the columns and rows of the image is calculated. Now that t
             R=size(I,1);
             C=size(I,2);
 
+Then, the image will be separated into 
 In this first section the image will be downsampled directly without making use of a filter.
             
             factor= app.Minimumfactorvalue1Spinner.Value;            
