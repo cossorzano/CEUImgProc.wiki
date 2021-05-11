@@ -7,7 +7,9 @@ The binary reconstruction algorithm is constituted of seven steps, which are cru
 3. Create a new variable T, which is going to be the exact as J in this step, this is needed in step 6
 4. Perform the image dilation to the image opened, which was the one generated in step 2. The dilation is obtained by the function "imdilate", the arguments are the image J from step 2 and the Structural Element.
 5. Generate a new image J and it is going to be the logical operation "and", of two images, the Noisy one, and the J from the previous step.
-6. 
+6. This step is crucial for the reconstruction process, will check if the image J is different from image T generated in step 3, whenever those images are not the same then go to step 3 and repeat the process until the opposite. This step was implemented with a while(1) until the condition is not fulfilled.
+7. The reconstructed image is obtained, here both T and J are the same and 
+
 
 
 
