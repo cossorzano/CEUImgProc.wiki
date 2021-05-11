@@ -1,1 +1,1 @@
-falta!!!!
+The binary reconstruction is a subtype of mathematical morphology, it has several uses 
