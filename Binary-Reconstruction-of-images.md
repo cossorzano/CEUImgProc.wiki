@@ -26,8 +26,8 @@ Binary reconstruction App representation:
 
 -The noisy image obtained:
 
+<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/noisy%20image.PNG" alt="Noisy image " width= 300"/></div>
 
-![NoisyImage](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/noisy%20image.PNG?raw=true)
 
 
 
@@ -37,4 +37,5 @@ Binary reconstruction App representation:
 -The reconstructed image:
 
 
-![ReconstImage](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/reconstructedimage.PNG)
+<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/reconstructedimage.PNG" alt="Reconstructed image " width= 300"/></div>
+
