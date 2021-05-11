@@ -53,7 +53,6 @@ _Outputs_
 _Explanation_
 
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/2.png)
-
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/3.png)
 
 
