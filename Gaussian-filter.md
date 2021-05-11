@@ -62,3 +62,11 @@ Finally, for computing the band-pass filter image zero-padding has been applied 
 > IMAGE COMPARISON
 
 <img src="https://github.com/cossorzano/CEUImgProc/blob/f1f8a32f61db90e46989c54765affc43667198e8/wikiImages/GaussFiltComparison.jpg" width="550" height="300">
+
+
+
+***
+
+> SHORT APPLICATION DEMO
+
+![](https://github.com/cossorzano/CEUImgProc/blob/9c305bd84bc0ce4c0ec8d489197d3717d888a7bf/wikiImages/GaussianFilterDemo.gif)
