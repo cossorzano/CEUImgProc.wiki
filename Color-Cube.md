@@ -12,6 +12,7 @@ In the design view, there are other buttons; enabling the user several options:
 * A value of c can be added on the Edit Field. The value wrote by the user is acquired, and divided by three, to know the specific value for the red, green and blue channel; since the value is c/3 the one that equivalue on the plane.
 
 To define the new plane on that specific  value, a matrix called vertices, has been created, where I put the value of c at the corresponding coordinate for each color channel. As we have 3 values, the new plane forms a triangle inside the color cube. To visualise the polygonal, the function patch has been used. For this function, we need to specify the coordinates of the polygon and the color of it (the matrix in this case will be the new color for that plane). To make clearer the visualisation of the plane, it is plotted in a 3D grid.
+
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/rgb.png" alt=" " width= 300"/></div>
 
 
