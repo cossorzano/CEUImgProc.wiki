@@ -5,7 +5,9 @@ The binary reconstruction algorithm is constituted of seven steps, which are cru
 1. Generate the structural element using the "valueH" obtained by the slider already mentioned. In this case, the radius and the number of elements of restructuration are going to be the same.
 2. Perform the image opening to the noisy image already generated, the function used is known as "imopen" and the arguments for it are an image (in this case a noisy one) and the structural element generated in step 1.
 3. Create a new variable T, which is going to be the exact as J in this step, this is needed in step 6
-4. 
+4. Perform the image dilation to the image opened, which was the one generated in step 2. The dilation is obtained by the function "imdilate", the arguments are the image J from step 2 and the Structural Element.
+5. Generate a new image J and it is going to be the logical operation "and", of two images, the Noisy one, and the J from the previous step.
+6. 
 
 
 
