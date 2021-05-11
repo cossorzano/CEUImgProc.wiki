@@ -23,7 +23,7 @@ _Inputs_
 The kernel.
  
 _Explanation_
-
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/1.png)
 
 **Function copyImage(I,deltax,deltay)**
 _Inputs_
