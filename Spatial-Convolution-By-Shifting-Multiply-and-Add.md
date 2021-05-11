@@ -22,9 +22,9 @@ This slider will appear as well in the first option, NxN blur. This slider is ab
 
 https://www.youtube.com/watch?v=8NsXRGXPm9I
 
-![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/ezgif.com-crop.gif)
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/3o.gif)
 
-![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/2v.gif)
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/4o.gif)
 
 
 **THE CODE**
