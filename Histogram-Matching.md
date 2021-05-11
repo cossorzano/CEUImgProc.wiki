@@ -83,3 +83,26 @@ _Output_
 **Option 3: Luminance to Band**
 
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/1W.png)
+
+
+**EXAMPLE**
+
+We have this degraded image:
+
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/Degraded.png)
+
+We have this target image:
+
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/Target.png)
+
+Luminance to Luminance:
+
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/LULU.jpg)
+
+Band to Band:
+
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/BABA.jpg)
+
+Luminance to Band:
+
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/LUBA.jpg)
