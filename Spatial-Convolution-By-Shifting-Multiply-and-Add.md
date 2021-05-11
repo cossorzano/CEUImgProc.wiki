@@ -20,6 +20,7 @@ This slider will appear as well in the first option, NxN blur. This slider is ab
 
 **Video of the app**
 
+https://youtu.be/Yo2FTh0dr5k 
 
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/ezgif.com-crop.gif)
 
