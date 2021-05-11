@@ -38,8 +38,12 @@ Firstly, the size of the columns and rows of the image is calculated. Now that t
             R=size(I,1);
             C=size(I,2);
 
-Then, the image will be separated into 
-In this first section the image will be downsampled directly without making use of a filter.
+Then, there will be a verifying step to see if the image is grayscale or RGB. 
+
+            [rows, columns, numberOfColorChannels] = size(I);
+            if numberOfColorChannels == 1
+
+If the image is in fact B&W the procedure will be as follows. In this first section the image will be downsampled directly without making use of a filter.
             
             factor= app.Minimumfactorvalue1Spinner.Value;            
             down1 = I(1:factor:R,1:factor:C, :);
@@ -56,3 +60,19 @@ The final approach has been to employ the MATLAB function "_imresize_". This fun
             down3 = imresize(I,factor2,'box', 'Antialiasing', true);
            
             
+On the other hand, if the image is RGB, each channel will be treated independently and the previous methodology will be applied to each channel individually. As an example, the code used to downsample without a filter can be seen below. 
+
+            RC = I(:,:,1);
+            GC = I(:,:,2);
+            BC = I(:,:,3);
+            
+            J_1 = RC(1:factor:R,1:factor:C, :);
+            J_2 = GC(1:factor:R,1:factor:C, :);
+            J_3 = BC(1:factor:R,1:factor:C, :);
+            
+            down1=zeros([size(J_1,1) size(J_1,2) 3]);
+            down1(:,:,1) = J_1;
+            down1(:,:,2) = J_2;
+            down1(:,:,3) = J_3;
+            
+              
