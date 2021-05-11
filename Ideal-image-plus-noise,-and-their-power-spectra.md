@@ -7,5 +7,3 @@ Once this decision is taken, if there is any variable to be determined, a slider
 Finally, the power spectrum of both images can be obtained by using the MatLab function imagesc( log10(abs(fftshift(fft2(I2))).^2 )); after turning the truecolor RGB image into a grayscale one by doing I2 = rgb2gray(I);
 
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/ImageAndNoise3.mp4)
-
-![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/ImageAndNoiseGIF4-1.mp4)
