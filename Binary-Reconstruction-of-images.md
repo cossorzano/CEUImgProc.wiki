@@ -11,17 +11,30 @@ The binary reconstruction algorithm is constituted of seven steps, which are cru
 7. The reconstructed image is obtained, here both T and J are the same, so it is needed to upload our image J is the same as T by doing (J = T) and finally represent the reconstructed image in the axis.
 
 The steps of the binary reconstruction algorithm are shown in a mathematical way in the following image:
-
+![binReconAlgorithm](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/binrecalgoritm.PNG)
 
 
 
 
 Binary reconstruction App representation:
--The original image
+-The original image:
 
--The noisy image (video)
+![originalImage](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/binReconstruction%20image.jpg)
+
+-the noisy image generation (video):
+
+-The noisy image obtained:
+
+
+![NoisyImage](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/noisy%20image.PNG?raw=true)
+
+
+
 
 -The reconstruction algorithm result (video)
 
--The reconstructed image 
+-The reconstructed image:
+
+
+![ReconstImage](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/reconstructedimage.PNG)
 
