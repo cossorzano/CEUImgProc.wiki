@@ -1,6 +1,6 @@
 This practice shows to the user automatically the color cube in 3D with thee possibly of rotation, in order to see all the shades and faces of the cube. 
 
-<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/color_cube.gif" alt="Color cube" width= 400"/></div>
+<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/color_cube.gif" alt="Color cube" width= 350"/></div>
 
 
 
