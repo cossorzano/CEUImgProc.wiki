@@ -21,7 +21,7 @@ This slider will appear as well in the first option, NxN blur. This slider is ab
 **Video of the app**
 
 
-
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/ezgif.com-crop.gif)
 
 **THE CODE**
 
@@ -51,6 +51,10 @@ _Outputs_
 
 _Explanation_
 
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/2.png)
+
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/3.png)
+
 
 **The function MultiplyAdd(I,value)**
 
@@ -59,3 +63,7 @@ _Inputs_
 --> I- is the copied image
 
 --> value- The associated kernel element for this copied image define in the operat()
+
+_Explanation_
+
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/4.png)
