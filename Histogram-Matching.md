@@ -31,3 +31,55 @@ https://www.youtube.com/watch?v=xmhYNL103NY
 
 
 **THE CODE**
+
+Fist we have to create the variables for the images.
+
+**Function to compute the luminance** 
+
+_Inputs_
+
+- Image
+
+_Outputs_
+
+- The luminance of the image
+
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/1f.png)
+
+
+**Function to compute the CDF of an image** 
+
+_Inputs_
+
+- Image
+
+_Outputs_
+
+- The CDF of the image
+
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/1CDF.png)
+
+
+**Function to compute a Look Up Table from CDF ** 
+
+_Inputs_
+
+- CDF of the degraded image
+- CDF of the target image
+
+_Output_
+
+- The LUT for changing the values of I to have similar histogram to J's.
+
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/1LUT.png)
+
+**Option 1: Luminance to Luminance**
+
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/1LL.png) 
+
+**Option 2: Band to Band**
+
+
+**Option 3: Luminance to Band**
+
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/1W.png)
