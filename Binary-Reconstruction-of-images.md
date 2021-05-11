@@ -3,12 +3,14 @@ The binary reconstruction app follows several steps: First, we transform our upl
 
 The binary reconstruction algorithm is constituted of seven steps, which are crucial for obtaining a noiseless image. The steps are the following:
 1. Generate the structural element using the "valueH" obtained by the slider already mentioned. In this case, the radius and the number of elements of restructuration are going to be the same.
-2. Perform the image opening to the noisy image already generated, the function used is known as "imopen" and the arguments for it are an image (in this case a noisy one) and the structural element generated in step 1.
-3. Create a new variable T, which is going to be the exact as J in this step, this is needed in step 6
+2. Perform the image opening to the noisy image already generated, the function used is known as "imopen" and the arguments for it are an image and the structural element generated in step 1.
+3. Create a new variable T, which is going to be the same as J in this step, this will be needed in step 6.
 4. Perform the image dilation to the image opened, which was the one generated in step 2. The dilation is obtained by the function "imdilate", the arguments are the image J from step 2 and the Structural Element.
-5. Generate a new image J and it is going to be the logical operation "and", of two images, the Noisy one, and the J from the previous step.
+5. Generate a new image J and it is going to be the logical operation "and", of two images, the Noisy one and the J from the previous step.
 6. This step is crucial for the reconstruction process, will check if the image J is different from image T generated in step 3, whenever those images are not the same then go to step 3 and repeat the process until the opposite. This step was implemented with a while(1) until the condition is not fulfilled.
-7. The reconstructed image is obtained, here both T and J are the same and 
+7. The reconstructed image is obtained, here both T and J are the same, so it is needed to upload our image J is the same as T by doing (J = T) and finally represent the reconstructed image in the axis.
+
+The steps of the binary reconstruction algorithm are shown in a mathematical way in the following image:
 
 
 
