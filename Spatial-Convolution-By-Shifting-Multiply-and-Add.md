@@ -70,3 +70,21 @@ _Inputs_
 _Explanation_
 
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/4.png)
+
+**Cases**
+
+For each option in the dropdown we have a different kernel. All of them are defined in the same way, so here is an example. 
+
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/6.png)
+
+But there are two exceptions:
+
+--> The negative kernels
+
+--> The NxN kernels, where you have to chose the size in the slider
+
+The first one is here explained:
+
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/7.png)
+
+The second exception is solved by conditions with the slider value. If the value is between two we approximate it to the nearest one.
