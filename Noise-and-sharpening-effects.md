@@ -11,8 +11,10 @@ If we select the option of just add noise to the image we can also select the ty
 2. Salt and pepper
 3. Speckle
 When selecting Gaussian noise we can also select the variance of this noise
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/noiseVideo.gif)
 
 If we select the option of sharpening the image we can select the sharpen amount with a slider:
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/sharpenVideo.gif)
 
 If we select the option of add noise and then sharpen the image we can select the type of noise and also the amount of sharpening:
-
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/sharpenNoiseVideo.gif)
