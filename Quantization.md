@@ -50,8 +50,16 @@ Now that the number and size of the levels has been obtained, the next step is t
                values(k) = (vector(k) + vector(k-1))/2;
             end
             
-Lastly, we apply this transformation to each RGB channel independently and subsequently join them together for its proper representation.
+By applying the following code we will allow the application to work with both grayscale and color images. The first step is to check whether the image is from one type or the other. To achieve this, we will look at the number of channels. If the number of channels is 1 it shows that we are dealing with a grayscale image.
             
+            [rows, columns, numberOfColorChannels] = size(I);
+            if numberOfColorChannels == 1
+                quant = imquantize (I, vector, values);
+                
+If it is not grayscale we apply this transformation to each RGB channel independently and subsequently join them together for its proper representation.
+         
+            else 
+   
             quantR = imquantize (R, vector, values);
             quantG  = imquantize (G, vector, values);
             quantB = imquantize (B, vector, values);
@@ -61,3 +69,10 @@ Lastly, we apply this transformation to each RGB channel independently and subse
             quant(:,:,2) = quantG;
             quant(:,:,3) = quantB;
             
+            end
+            figure;
+            imshow(uint8(quant))
+            axis off
+            title('QUANTIZED IMAGE')
+
+           
