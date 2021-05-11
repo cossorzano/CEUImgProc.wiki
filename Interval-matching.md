@@ -18,3 +18,10 @@ Key points:
 * The application has the feature to export the obtained image to another window.
 
 ![](https://github.com/cossorzano/CEUImgProc/blob/7250fd209fa31869ebce437e33cbe8eb3a9c7bb6/wikiImages/intervalMatch.jpg)
+
+
+
+***
+> SHORT APPLICATION DEMO
+
+![](https://github.com/cossorzano/CEUImgProc/blob/9c305bd84bc0ce4c0ec8d489197d3717d888a7bf/wikiImages/IntervalMatchingDemo.gif)
