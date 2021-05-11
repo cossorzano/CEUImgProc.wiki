@@ -5,19 +5,13 @@ We can select:
 2. Produce sharpening to the image
 3. Add noise to the image and sharpen the noisy image
 
-![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/app.png)
-
-
 If we select the option of just add noise to the image we can also select the type of noise that we are adding:
 1. Gaussian noise
 2. Salt and pepper
 3. Speckle
-
-![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/addNoise.gif)
+When selecting Gaussian noise we can also select the variance of this noise
 
 If we select the option of sharpening the image we can select the sharpen amount with a slider:
-![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/sharpen.gif)
 
 If we select the option of add noise and then sharpen the image we can select the type of noise and also the amount of sharpening:
 
-![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/sharpenNoise.gif)
