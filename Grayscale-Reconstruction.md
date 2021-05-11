@@ -1,2 +1,1 @@
-# Tool
-## Tool that performs an HSV conversion and represents RGB images
+## Tool that performs the Grayscale Reconstruction of an image
