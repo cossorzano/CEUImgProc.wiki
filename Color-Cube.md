@@ -4,6 +4,7 @@ This practice shows to the user automatically the color cube in 3D with thee pos
 
 
 
+
 To do that: the six different faces of the cube has been defined as vectors with the corresponding coordinates. A vector for each color must be also be defined, to specify the exact color for each vertex of the cube(blue, red, green, white, black, cyan, yellow, magenta) with the use of the function zeros to create a 3D array. 
 
 To add the color to the 3D figure,  the function fill3 has been used, which created a flat-shaded on polygons, it also enables to fill multiple areas with different colors for each one.
