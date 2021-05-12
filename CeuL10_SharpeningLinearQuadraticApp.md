@@ -12,8 +12,7 @@ Linear:   ![](https://i.gyazo.com/4f7b780059fe1bc774e900cc111e1423.png)
 Quadratic: ![](https://i.gyazo.com/1025e5eb5fbf3b6a3ad4b26564200e93.png)
 
 A demo of its use is shown below: 
-
-![](demoo.mp4)
+![](demoo. gif)
 
 
 
