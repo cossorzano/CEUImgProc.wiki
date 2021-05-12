@@ -1,5 +1,6 @@
-In this practice, the designed tool takes as an input a sample image, and then outputs a new version of the input image with its channles partially or totally decomposed, in order to show how the RGB display is computed
-After opening the teacher's app menu, and selecting an image, we navigate throught the menu until we arrive at lesson 4. There, a small window will pop out to show us the tool's options
+In this app, the input image specified by the user undergoes a process where different kinds of noises are added, before obtaining an output consisting on four elements: the image after the effects of the noise, its histogram, its autocorrelation and the PDS of the image.
+
+After opening the teacher's app menu, and selecting an image, we navigate throught the menu until we arrive at lesson 15. There, a small window will pop out to show us the tool's options
 
 The first option allows us to add gaussian noise to an image multiple times, and the computes the histogram, the autocorrelation and the PDS of the output image
 
