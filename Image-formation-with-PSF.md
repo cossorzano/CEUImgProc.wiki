@@ -4,3 +4,21 @@ The aim of this graphical interface application is to show the effect of PSF as 
 
 In order to demonstrate de effect of image degradation due to PSF and added noise the following application was designed: 
 
+Initially, the default image that appears on the window is the undegraded image (I). Right below it, the user will find two different sliders, one to specify the length of the blur he wants the image to have, and another one to specify the angle of the blur. These two parameters are needed for the matLab function "fspecial" which simulates the effect of having real PSF on images. Here is an example on how this works:
+
+Using the first slider to modify the PSF blur length:
+
+![](https://github.com/cossorzano/CEUImgProc/blob/MaCeleste/wikiImages/blur-length.gif)
+
+Using the second slider to modify the PSF blur angle:
+
+![](https://github.com/cossorzano/CEUImgProc/blob/MaCeleste/wikiImages/blur_angle.gif)
+
+
+Function used in Matlab in order to implement the PSF effect on the image: 
+
+![](https://github.com/cossorzano/CEUImgProc/blob/MaCeleste/wikiImages/psf_code.png)
+
+
+
+
