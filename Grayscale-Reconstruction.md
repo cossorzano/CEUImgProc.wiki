@@ -8,6 +8,7 @@ It is important to note that the image altered with noise will not appear until 
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/GrayRecons_Noise_mmsan.gif" alt="Noisy explanation" width= 500"/></div>
 
 2. In the right box with the title Reconstructed Image will appear the final image after having been grayscale recontructed. Which won't be shown, if the SE slider is not changed, as in the Noisy Image.
+<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/GrayRecons_reconstructed_mmsan.gif" alt="Noisy explanation" width= 500"/></div>
 
 **Is important to follow this steps or the images will not be shown.**
 
