@@ -20,5 +20,5 @@ The user must select if the desired pixelated image has all bands equal or R, G 
 
 <div align="center"> Here is an example taking 8x as the factor for the red channel, 4x factor for the green channel and 2x for the blue channel.</div>
 
-<div align="center"> <img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/RGBbands1.jpg" width= 500/></div>
-<div align="center"> <https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/RGBbands2.jpg" width= 250/></div>
+<div align="center"> <img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/RGBbands1.jpg" width= 800/></div>
+<div align="center"> <img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/RGBbands2.jpg" width= 400/></div>
