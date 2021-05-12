@@ -3,21 +3,26 @@ In other words, the pixels of the resultant image are the average of the N x N b
 The user must select if the desired pixelated image has all bands equal or R, G and B pixelated by different factors.
 * If the **All bands equal** option from the drop-down menu is selected, the then the factor by which the image must be pixelated is chosen from the radio button options: 2x, 4x, 8x, 16x. After clicking execute, a new window will appear with the resultant image, which is the original image pixelated by that factor.
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/Pixelization.gif" alt=" " width= 700"/></div>
-<div align="center">Original image fluorescence cells</div>
-<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/fluorescenceCells.jpg" width= 250"/></div>
+<br/><br/>
+<div align="center">Original image fluorescence cells<br/><br/></div>
+<div align="center">
+<img src="https://github.com/cossorzano/CEUImgProc/blob/master/fluorescenceCells.jpg" width= 250" title="Original image"/></div>
+<br/><br/>
+
 <div align="center">These are the 2x, 4x, 8x and 16x resultant images taking  “fluorescenceCells.jpg” as the original image.</div>
 <div align="center">
-<img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/All_bands_equal_2x.jpg" width= 200/>
-<img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/All_bands_equal_4x.jpg" width= 200"/>
-<img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/All_bands_equal_8x.jpg" width= 200" />
-<img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/All_bands_equal_16x.jpg" width= 200"/>
+<img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/All_bands_equal_2x.jpg" width= 200 title="2x"/>
+<img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/All_bands_equal_4x.jpg" width= 200 title="4x"/>
+<img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/All_bands_equal_8x.jpg" width= 200 title="8x" />
+<img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/All_bands_equal_16x.jpg" width= 200 title="16x"/>
+</div>
 
 * If the **R,G,B Bands** option from the drop-down menu is selected, then a factor for each color channel must be selected. After clicking execute, two new windows will appear: one of them shows  the image of each color channel pixelated by the factor indicated and the second one shows the image resultant from the merging of those three channels
+> * It must be taken into consideration that this option can only be used with an image with 3 channels. If the image has another number of channels, a message appears on screen warning the user.
 
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/Pixelization2.gif" width= 700"/>
-
+<br/><br/>
 <div align="center"> Here is an example taking 8x as the factor for the red channel, 4x factor for the green channel and 2x for the blue channel.</div>
-
-
-<div align="center"> <img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/RGBbands1.jpg" width= 800/></div>
-<div align="center"> <img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/RGBbands2.jpg" width= 400/></div>
+<div align="center"> <img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/RGBbands1.jpg" title="Pixelization by color" width= 800/></div>
+<div align="center">Image with merged color channels (each channel different pixelization factor) </div>
+<div align="center"> <img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/RGBbands2.jpg" width= 400 title="Pixelization with color channnels merged"/></div>
