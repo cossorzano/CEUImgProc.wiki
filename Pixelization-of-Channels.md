@@ -1,6 +1,5 @@
 This tool computes the **pixelization of an image.** To achieve this, the user must indicate the factor of pixelization. This tool will make a 2x2, 4x4, 8x8 or 16x16 block average depending on the factor chosen and replace all those pixels by that average. The larger the factor of pixelization, the lower the resolution.
-In other words, the pixels of the resultant image are the average of the N x N blocks in the original image.
-
+In other words, the pixels of the resultant image are the average of the N x N blocks in the original image.<br/><br/>
 The user must select if the desired pixelated image has all bands equal or R, G and B pixelated by different factors.
 * If the **All bands equal** option from the drop-down menu is selected, the then the factor by which the image must be pixelated is chosen from the radio button options: 2x, 4x, 8x, 16x. After clicking execute, a new window will appear with the resultant image, which is the original image pixelated by that factor.
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/Pixelization.gif" alt=" " width= 700"/></div>
@@ -18,6 +17,7 @@ The user must select if the desired pixelated image has all bands equal or R, G 
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/Pixelization2.gif" width= 700"/>
 
 <div align="center"> Here is an example taking 8x as the factor for the red channel, 4x factor for the green channel and 2x for the blue channel.</div>
+
 
 <div align="center"> <img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/RGBbands1.jpg" width= 800/></div>
 <div align="center"> <img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/RGBbands2.jpg" width= 400/></div>
