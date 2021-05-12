@@ -14,7 +14,7 @@ For a correct use of the app the following steps must be developed:
 
 ![Execution](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/execute_AFL_rvr.png)
 
-3. The "Execute" boton must be pressed.
+3. The "Execute" button must be pressed.
 
 Once the execute boton has been pressed we will be able to see the analytical function that we had introduced plot it in the Edge and we will obtain the output image in a new window.
 
