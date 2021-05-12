@@ -6,8 +6,9 @@ This tool consists of two images and a slider. The first image is the original i
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/JPEGqualities.gif" width= 700"/></div>
 
 
-Here’s a close up comparison of the original image compared to a JPEG image at 10% quality and a comparison of the original image with the JPEG image at 25% quality
+Here’s a Close up comparison of the original image compared to a JPEG image at 10% quality and a comparison of the original image with the JPEG image at 25% quality
 
-
+<div align="center">Close up comparison of the original image to the JPEG image at 10% quality 
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/comparison1.PNG" width= 700"/></div>
+<div align="center">Close up comparison of the original image to the KPEG image at 25% quality
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/comparison2.PNG" width= 700"/></div>
