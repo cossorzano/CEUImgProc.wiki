@@ -35,5 +35,8 @@ Below are three videos of how these two images that were previously discussed ar
 
 For Clown image:
 
+With Area = 5: 
+
+
 
 
