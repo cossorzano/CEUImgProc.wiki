@@ -13,7 +13,9 @@ The implantation of an Ideal Lowpass Filter (ILPF) diminishes or eliminates the 
 
 If we establish:
 
-> * D(u,v) as the Euclidean Distance from any point  (u, v) to the origin of the frequency plane: (L9_IF_EDistance)
+> * D(u,v) as the Euclidean Distance from any point  (u, v) to the origin of the frequency plane: 
+
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/L9_IF_EDistance.png)
 > * D0 is the cutoff frequency, a positive constant.
 
 ILPF can be represented as:
