@@ -49,6 +49,8 @@ So the resulting code for MATLAB for a grayscale image (I) of r rows and c colum
 		
 This will be an example of the usability of the blur functionality of a colour image for a 17x17 blur:
 
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/gif_BlurEdge.gif)
+
 ### Edge Dector
 
 The aim of this functionality is to identify points in a digital image at which the image brightness changes sharply or, more formally, has discontinuities. Those points are typically organized into a set of curved line segments , termed  as edges.
