@@ -23,5 +23,6 @@ During the execution of the app, it is important to understand several things:
 
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/FT1_recortada.png)
 
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/FT2_recortada.png)
 
 
