@@ -12,7 +12,6 @@ The user must select if the desired pixelated image has all bands equal or R, G 
 <img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/All_bands_equal_4x.jpg" width= 250"/>
 <img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/All_bands_equal_8x.jpg" width= 250" />
 <img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/All_bands_equal_16x.jpg" width= 250"/>
-</div>
 
 * If the **R,G,B Bands** option from the drop-down menu is selected, then a factor for each color channel must be selected. After clicking execute, two new windows will appear: one of them shows  the image of each color channel pixelated by the factor indicated and the second one shows the image resultant from the merging of those three channels
 
