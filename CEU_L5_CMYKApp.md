@@ -24,12 +24,38 @@ To obtain the values of CMY from the RGB, it can be applied the following formul
 
 ![Link4](https://github.com/cossorzano/CEUImgProc/blob/e7de630fd73d3d3e6fe349b0108ce04c7a2dacd3/wikiImages/Hec4.png)
 
-The application takes an image, reads the RGB values, and transform into the new CMY ones.
+
+This is the interface of the application:
+ LINK 6
 
 
+This is the figure after executing with the CMYK button pressed:
 
 
+LINK 7
+
+This is the figure after executing with the RGB button pressed:
+
+LINK 8
+
+
+The code for computing the CMYK is the following:
 
 ![Link5](https://github.com/cossorzano/CEUImgProc/blob/e7de630fd73d3d3e6fe349b0108ce04c7a2dacd3/wikiImages/Hec5.png)
 
+The application reads an image (for example: 'fluorescenceCells.jpg'), takes the values of each channel:
+- Red (Layer 1)
+- Green (Layer 2)
+- Blue (Layer 3)
+Then, the CMY colors are calculated following the formula previously commented.
+It's important to cast the values to double type, and after that, casting again to uint8 type.
+As we are working with integers of 8 bits, each color is multiplied by 255 (maximum value 2^8) on each channel.
+Afterwards, each channel and the combination of the three of them are plot
 
+
+
+
+
+
+            
+            
