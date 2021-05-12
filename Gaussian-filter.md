@@ -34,11 +34,11 @@ When the low-pass filter is selected, the filtration is done following the gener
 
 > IMPULSE RESPONSE FEATURES
 
-* PSD Module in Log Scale
+* Module in Log Scale
 <img src="https://github.com/cossorzano/CEUImgProc/blob/17934e68a680c63c3f943d93af21dbca14714839/wikiImages/LPimpulseLOG.jpg" width="900" height="300">
 
 
-* PSD Module in Linear Scale
+* Module in Linear Scale
 <img src="https://github.com/cossorzano/CEUImgProc/blob/17934e68a680c63c3f943d93af21dbca14714839/wikiImages/LPimpulse.jpg" width="900" height="300">
 
 
