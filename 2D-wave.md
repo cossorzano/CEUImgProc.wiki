@@ -14,3 +14,5 @@ Then you have two spinners where you can select the Kx and Ky again, but those v
 ![](https://github.com/cossorzano/CEUImgProc/blob/2efe0736d5a508bdcaaaa16685179b427903c6a6/wikiImages/gus_10.jpg)
 
 In this image we have the 2D wave plot just in two dimensions. We can observe the different deepnesses of the wave run by the constants chosen
+
+Video of how it works: https://youtu.be/mZ3zwHrs56k
