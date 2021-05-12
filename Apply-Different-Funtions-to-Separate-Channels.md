@@ -25,5 +25,4 @@ When an option is selected to execute the program it is necessary to press the E
 
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/todos_cambiados_igual.png)
 
-Video:
-
+Video: https://www.youtube.com/watch?v=6wvwaFLCePY
