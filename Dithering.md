@@ -25,6 +25,12 @@ Example (Using 4 colors)
 
 ORIGINAL IMAGE
 
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/dithering5.PNG)
+
 NO DITHERING
 
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/dithering6.PNG)
+
 DITHERING
+
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/dithering7.PNG)
