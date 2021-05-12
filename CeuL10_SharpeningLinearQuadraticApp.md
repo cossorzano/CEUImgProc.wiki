@@ -13,7 +13,7 @@ Quadratic: ![](https://i.gyazo.com/1025e5eb5fbf3b6a3ad4b26564200e93.png)
 
 A demo of its use is shown below: 
 
-https://gyazo.com/aa00a50a01d203e8f70332ed024baec9
+![](demoo.mp4)
 
 
 
