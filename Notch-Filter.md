@@ -41,4 +41,8 @@ With Area = 5:
 
 With Area = 1:
 
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/NotchFilter1.gif)
 
+For Moon landing image:
+
+With Area = 20:
