@@ -21,8 +21,8 @@ The edge detected image can be obtained from the sobel gradient by using a thres
 -  With the edges button, the border of the objects on the image can be really good appreciate since we have computed the gradient and the threshold value; being extremely useful for detection of details.
 
 
-<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/butterfly.png" alt=" " width= 500"/></div>
+<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/butterfly.png" alt=" " width= 600"/></div>
 
 ***
 
-<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/ct.png" alt=" " width= 500"/></div>
+<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/ct.png" alt=" " width= 600"/></div>
