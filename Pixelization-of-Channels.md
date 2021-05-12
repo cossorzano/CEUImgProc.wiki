@@ -1,0 +1,16 @@
+This tool computes the pixelization of an image.  To achieve this, the user must indicate the factor of pixelization. This tool will make a 2x2, 4x4, 8x8 or 16x16 block average depending on the factor chosen and replace all those pixels by that average. The larger the factor of pixelization, the lower the resolution.
+In other words, the pixels of the resultant image are the average of the N x N blocks in the original image.
+The user must select if the desired pixelated image has all bands equal or R, G and B pixelated by different factors.
+•	If the first option from the drop-down menu is selected, the then the factor by which the image must be pixelated is chosen from the radio button options: 2x, 4x, 8x, 16x. After clicking execute, a new window will appear with the resultant image, which is the original image pixelated by that factor.
+This are the 2x, 4x, 8x and 16 resultant images taking  “fluorescenceCells.jpg” as the original image.
+
+** gif 1**
+
+*** aqui va foto original + fotos 2x 4x 8x y 16x***
+
+•	If the second option from the drop-down menu is selected, then a factor for each color channel must be selected. After clicking execute, two new windows will appear: one of them shows  the image of each color channel pixelated by the factor indicated and the second one shows the image resultant from the merging of those three channels
+
+Here is an example taking 8x as the factor for the red channel, 4x factor for the green channel and 2x for the blue channel
+
+
+**gif 2** 
