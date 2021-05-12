@@ -25,3 +25,6 @@ Looks at the 16 nearest cell centers to the output and fits a smooth curve throu
 The MatLab code is:
 
 ![Link3](https://github.com/cossorzano/CEUImgProc/blob/e8c90fa1a0ea207864652c4cb7d4c48c5920961a/wikiImages/Hector3.png)
+
+Imresize, is a function of Matlab which scales by the specified factor and the proper interpolation method
+Using subplot, makes it easier to compare both images with the same dimension
