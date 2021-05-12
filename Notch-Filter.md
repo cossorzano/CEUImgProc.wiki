@@ -13,3 +13,13 @@ The Notch filter is characterized by rejecting a given frequency, between the up
 This app is going to do all those things and manages to filter out the noise. The Notch filter will then be applied to these two images. These images are noisy, and the goal is to remove it using that filter.
 
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/Image%20with%20noise.jpeg) 
+
+
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/moonlanding.png)
+
+During the execution of the app, it is important to understand several things:
+-	The section where a numeric value is requested for “Area” refers to how many points in the image will be taken around the selected points of the Fourier Transform of the noisy image.
+-	The application allows you to choose certain points in the Fourier Transform, and therefore in the frequency domain. Those points that will be marked to filter, can be seen very clearly in the following images. Those points are going to be frequencies and they are going to be selected in the following way:
+
+
+
