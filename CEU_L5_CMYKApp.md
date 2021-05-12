@@ -54,6 +54,9 @@ As we are working with integers of 8 bits, each color is multiplied by 255 (maxi
 Afterwards, each channel and the combination of the three of them are plot
 
 
+Here is a video showing how the application works:
+https://youtu.be/xSS_hf95M1U
+
 
 
 
