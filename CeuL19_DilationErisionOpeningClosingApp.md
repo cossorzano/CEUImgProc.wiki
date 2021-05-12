@@ -48,7 +48,7 @@ The shape of this Structuring Element is introduced by the user as well as the s
 
 The grayscale dilation of an image involves assigning to each pixel, the maximum value found over the neighbourhood of the structuring element. The dilated value of a pixel x is the maximum value of the image in the neighbourhood defined by the SE when its origin is at x:
 
-IMAGE
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/dilation.png)
 
 The MATLAB code that performs dilation, being “shape” the argument that define the shape of the Structuring Element, and “s” its size, for an Image of r rows an c columns:
 
@@ -85,7 +85,7 @@ GIF
 ### EROSION
 The grayscale erosion of an image involves assigning to each pixel, the minimum value found over the neighbourhood of the structuring element. The eroded value of a pixel x is the minimum value of the image in the neighbourhood defined by the SE when its origin is at x:
 
-IMAGE
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/erosion.png)
 
 The MATLAB code that performs erosion, being “shape” the argument that define the shape of the Structuring Element, and “s” its size, for an Image of r rows an c columns:
 
@@ -126,7 +126,7 @@ GIF
 
 The grayscale opening of an image involves performing a grayscale erosion, followed by grayscale dilation. The opened value of a pixel is the maximum of the minimum value of the image in the neighborhood defined by the SE
 
-IMAGE
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/opening.png)
 
 An example of Opening for distance=9 of a octagon-shaped structuring element:
 
@@ -136,7 +136,7 @@ GIF
 
 The grayscale closing of an image involves performing a grayscale dilation, followed by grayscale erosion.
 
-IMAGE
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/closing.png)
 
 An example of Closing for distance=10 width square-shaped structuring element:
 
