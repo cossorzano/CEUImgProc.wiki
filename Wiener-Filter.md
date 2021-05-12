@@ -9,7 +9,9 @@ The following code was used to add/modify the noise being added to the image:
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/NoiseSliderCode.png)
 
 
-However, the purpose of this application is to filter a noisy image, meaning to remove as much as possible Gaussian noise from it. The image will not be perfect as it was at the beginning, but the Wiener filter does work efficiently enough to provide the best estimated signal with respect to the squared error averaged applied over the original image. The Wiener Filter is the best option to minimize the mean squared error and to solve the the problem in image restoration. By modifying the Kernel size the Wiener filter will show a different performance. The larger the Kernel the better the effect of the filter.
+However, the purpose of this application is to filter a noisy image, meaning to remove as much as possible Gaussian noise from it. The image will not be perfect as it was at the beginning, but the Wiener filter does work efficiently enough to provide the best estimated signal with respect to the squared error averaged applied over the original image. The Wiener Filter is the best option to minimize the mean squared error and to solve the the problem in image restoration. By modifying the Kernel size the Wiener filter will show a different performance. The larger the Kernel the better the effect of the filter over the image. This change can be seen on the second image as the "Kernel Size" slider is being regulated.
+
+
 
 
 
