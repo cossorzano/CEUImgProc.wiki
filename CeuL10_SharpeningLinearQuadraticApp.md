@@ -12,7 +12,7 @@ Linear:   ![](https://i.gyazo.com/4f7b780059fe1bc774e900cc111e1423.png)
 Quadratic: ![](https://i.gyazo.com/1025e5eb5fbf3b6a3ad4b26564200e93.png)
 
 A demo of its use is shown below: 
-https://i.gyazo.com/aa00a50a01d203e8f70332ed024baec9.mp4
 
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/demotdi.gif)
 
 
