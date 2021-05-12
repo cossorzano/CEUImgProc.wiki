@@ -5,8 +5,8 @@ In order to extract the border of an image, the sobel gradient has been used; wh
 
 Since the image uploaded may be in color, the function rg2gray is used to convert a truecolor RGB image into the grayscale, getting rid of the hue and saturation but remaining the luminance. 
 For the x direction and the y direction, the sobel mask is computed for each direction; and then the gradient of the image is then computed for the whole image matrix.
-Gx is defined as the derivative in the x-direction; obtained by subtracting  the first row from the third row using the mask.
-Gy, is defined, as well, as the derivative in the y-direction; obtained by subtracting  the first row from the third row using the mask.
+- Gx is defined as the derivative in the x-direction; obtained by subtracting  the first row from the third row using the mask.
+- Gy, is defined, as well, as the derivative in the y-direction; obtained by subtracting  the first row from the third row using the mask.
 
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/formula_sobel.png" alt=" " width= 200"/></div>
 
