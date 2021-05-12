@@ -17,7 +17,7 @@ Gy, is defined, as well, as the derivative in the y-direction; obtained by subtr
 The edge detected image can be obtained from the sobel gradient by using a threshold value, of 100 in this case. If the sobel gradient values are lesser than the threshold value, then it is replaced with the threshold value. 
 
 - By clicking on the view original image button, the image that was loaded, will show again. This button was added in case the user want to check again the original image or compare it with the new ones. 
-- With the sobel gradient button, the grayscale image can be visualise and we can already appreciate the borders of the objects on the image.
+- With the sobel gradient button, the grayscale image with the sobel gradient computed, can be visualise and we can already appreciate the borders of the objects on the image.
 -  With the edges button, the border of the objects on the image can be really good appreciate since we have computed the gradient and the threshold value; being extremely useful for detection of details.
 
 
