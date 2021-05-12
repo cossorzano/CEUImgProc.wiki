@@ -28,3 +28,7 @@ The MatLab code is:
 
 Imresize, is a function of Matlab which scales by the specified factor and the proper interpolation method
 Using subplot, makes it easier to compare both images with the same dimension
+
+
+Here is a demonstration of the application being used
+https://youtu.be/6f3sDNF73Uo
