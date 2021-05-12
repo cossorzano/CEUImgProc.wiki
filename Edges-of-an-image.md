@@ -19,3 +19,10 @@ The edge detected image can be obtained from the sobel gradient by using a thres
 - By clicking on the view original image button, the image that was loaded, will show again. This button was added in case the user want to check again the original image or compare it with the new ones. 
 - With the sobel gradient button, the grayscale image can be visualise and we can already appreciate the borders of the objects on the image.
 -  With the edges button, the border of the objects on the image can be really good appreciate since we have computed the gradient and the threshold value; being extremely useful for detection of details.
+
+
+<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/butterfly.png" alt=" " width= 300"/></div>
+
+***
+
+<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/ct.png" alt=" " width= 300"/></div>
