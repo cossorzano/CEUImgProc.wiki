@@ -6,7 +6,7 @@ The application allows the user to choose the number of colors by which the imag
 
 Once the number of colors has been selected and the accept button has been pressed, two new tabs will open: one showing the quantized image without usin dithering and the othre applying dithering.
 
-Example (Using 8 colors)                                                         Example (Using 4 colors)
+Example (Using 8 colors)                    
 
 ORIGINAL IMAGE:
 
@@ -19,3 +19,12 @@ NO DITHERING:
 DITHERING:
 
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/dithering4.PNG)
+
+
+Example (Using 4 colors)
+
+ORIGINAL IMAGE
+
+NO DITHERING
+
+DITHERING
