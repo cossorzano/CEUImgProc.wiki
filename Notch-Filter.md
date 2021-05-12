@@ -30,6 +30,10 @@ During the execution of the app, it is important to understand several things:
 
 It is not going to be necessary to take all the points of the whole image. With taking the points that belong to one half of the image is enough. This is because the application will select the complementary ones (look the selected points in the previous images)
 
-Below are two videos of how these two images that were previously discussed are filtered:
+Below are three videos of how these two images that were previously discussed are filtered. Two of those are from the same image but applying different values for the area with the goal of compare the finally filtration.
+
+
+For Clown image:
+
 
 
