@@ -6,4 +6,4 @@ Once this is done, this enhanced image is added to the original one, resulting i
 
 The slider shown in the app determines the intensity of the sharpening. To show its functionality, this tool has been executed many times, producing sharpened images of the original one but with different intensities. 
 
-![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/ImageSharpening3.mp4)
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/SharpeningGIF5.gif)
