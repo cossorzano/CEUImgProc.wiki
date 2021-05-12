@@ -23,10 +23,12 @@ The edge detected image can be obtained from the sobel gradient by using a thres
 
 ***
 
-**EXAMPLES:**
+**EXAMPLE 1:**
 
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/butterfly.png" alt=" " width= 700"/></div>
 
 ***
+
+**EXAMPLE 2:**
 
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/ct.png" alt=" " width= 700"/></div>
