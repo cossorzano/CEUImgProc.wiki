@@ -1,7 +1,7 @@
 Edge detection has many applications as an image processing tool, since the edges are basic features of the images and widely used. The medical filed is one of the most important ones, since we may appreciate more details on the images with the edge detection.
 
 
-In order to extract the border of an image, the sobel gradient has been used; which is really useful to extract the border of an image. It is calculated as an approximation of the gradient function of an image of a certain intensity, to emphasise regions of high spatial frequency that correspond to edges. It is used to find the approximate absolute gradient magnitude at each point in an input grayscale image.
+In order to extract the border of an image, the sobel gradient has been used; which is really useful. It is calculated as an approximation of the gradient function of an image of a certain intensity, to emphasise regions of high spatial frequency that correspond to edges. It is used to find the approximate absolute gradient magnitude at each point in an input grayscale image.
 
 Since the image uploaded may be in color, the function rg2gray is used to convert a truecolor RGB image into the grayscale, getting rid of the hue and saturation but remaining the luminance. 
 For the x direction and the y direction, the sobel mask is computed for each direction; and then the gradient of the image is then computed for the whole image matrix.
