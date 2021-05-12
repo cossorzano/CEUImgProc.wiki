@@ -12,3 +12,5 @@ If you move the slider in the upward direction, it is seen as the brightness val
 
 
 
+
+
