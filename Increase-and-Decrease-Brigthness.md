@@ -10,6 +10,7 @@ Here is how the app works. Specifically, it will be applied on the following ori
 
 If you move the slider in the upward direction, it is seen as the brightness values in the red channel increase. Compared to the original image, you can see how the originally red areas shine brighter. However, if you move the slider down it is seen as those brightness levels disappear. The closer the values of pixel of the red channel to 255, the brighter it will be. 
 
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/RojoAlto.png) 
 
 
 
