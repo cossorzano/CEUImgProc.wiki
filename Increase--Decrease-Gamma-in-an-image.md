@@ -6,6 +6,7 @@ First an image has to be loaded in the shown window:
 
 
 After that we will go to the "Lectures" window and then choose the "Lecture 04. Point processing" window selecting afterwards "IncreaseDecreaseGamma" as shown:
+
  ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/HowToFindIncreaseDecreaseGamma.PNG)
 
 After clicking on the shown window, an interface as shown should appear, including the loaded image:
