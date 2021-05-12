@@ -80,7 +80,7 @@ The MATLAB code that performs dilation, being “shape” the argument that defi
 
 An example of Dilation for a 10 radius disk-shaped Structuring Element:
 
-GIF
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/dilation_v.gif)
 
 ### EROSION
 The grayscale erosion of an image involves assigning to each pixel, the minimum value found over the neighbourhood of the structuring element. The eroded value of a pixel x is the minimum value of the image in the neighbourhood defined by the SE when its origin is at x:
@@ -120,7 +120,7 @@ The MATLAB code that performs erosion, being “shape” the argument that defin
 
 An example of Erosion for distance=10 of a diamond-shaped Structuring Element:
 
-GIF
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/erosion_v.gif)
 
 ### Opening
 
@@ -130,7 +130,7 @@ The grayscale opening of an image involves performing a grayscale erosion, follo
 
 An example of Opening for distance=9 of a octagon-shaped structuring element:
 
-GIF
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/opening_v.gif)
 
 ### Closing
 
@@ -140,4 +140,4 @@ The grayscale closing of an image involves performing a grayscale dilation, foll
 
 An example of Closing for distance=10 width square-shaped structuring element:
 
-GIF
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/closing_v.gif)
