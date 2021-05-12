@@ -45,7 +45,7 @@ When the low-pass filter is selected, the filtration is done following the gener
 
 
 ### HIGH-PASS FILTER
-In another hand, when the high-pass filter is selected, it is computing the inverse of the low-pass filter (High = 1 – Low). With this in mind it is clear that the image must show the corresponding high frequency values for every color channel (Red, Green and Blue). The filtration process is the same as for Low-pass filter, but this time the filtration is done following the general 2D Gaussian filter formula for every color channel and combined back into a resulting high-pass filtered image.
+In another hand, when the high-pass filter is selected, it is computing the inverse of the low-pass filter `High = 1 – Low`. With this in mind it is clear that the image must show the corresponding high frequency values for every color channel (Red, Green and Blue). The filtration process is the same as for Low-pass filter, but this time the filtration is done following the general 2D Gaussian filter formula for every color channel and combined back into a resulting high-pass filtered image.
 
 
 > IMAGE COMPARISON
