@@ -7,9 +7,13 @@ This tool provides two different functionalities to apply to an image:
 If a blurred image is observed carefully then a common thing to notice is that image is smooth meaning edges are not observed. It can be said that the filter used for blurring is a low pass filter, because it allows low frequency to enter and stop high frequency. Here frequency means the change of pixel value. Around edge pixel value changes rapidly as blur image is smooth so high frequency should be filtered out.
 
 For performing blur over the image, the app uses a moving window convolution. Convolution in 2D operates on two images, with one functioning as the input image and the other, called the kernel (window), serving as a filter.
+
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/conv_formula.png)
  
 where J(r,c) is the output image of convolving the window H(r,c) over the input image I(r,c).  
 The moving average filter replaces each pixel with the average pixel value of it and a neighbourhood window of adjacent pixels. For this purpose, the moving average is defined as a matrix of n x n (specified by the user), where all values are 1/(n x n). The larger this value is, the blurrier effect is obtained. An example of a moving window for n=3:
+
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/matrix_MW.png)
  
 The steps that the algorithm follows are:
 
