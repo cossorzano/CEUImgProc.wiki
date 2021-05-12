@@ -37,6 +37,8 @@ For Clown image:
 
 With Area = 5: 
 
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/NotchFilter_5.gif)
 
+With Area = 1:
 
 
