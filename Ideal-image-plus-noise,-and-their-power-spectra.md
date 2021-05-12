@@ -5,14 +5,22 @@ As it can be seen in the videos, there is a Drop Down that allows the user to ch
 Gaussian noise example:
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/NoiseGaussianGIF.gif)
 
+
+
 Poisson noise example:
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/NoisePoissonGIF.gif)
+
+
 
 Salt & Pepper noise example:
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/NoiseSaltPepperGIF.gif)
 
+
+
 Speckle noise example:
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/NoiseSpeckleGIF.gif)
+
+
 
 Once this decision is taken, if there is any variable to be determined, a slider will appear, allowing the user to modify the variance or density of the noise, as it is done in the examples above.
 
