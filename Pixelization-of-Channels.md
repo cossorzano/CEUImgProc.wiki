@@ -16,10 +16,9 @@ The user must select if the desired pixelated image has all bands equal or R, G 
 
 * If the **R,G,B Bands** option from the drop-down menu is selected, then a factor for each color channel must be selected. After clicking execute, two new windows will appear: one of them shows  the image of each color channel pixelated by the factor indicated and the second one shows the image resultant from the merging of those three channels
 
-*gif 2*
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/Pixelization2.gif" width= 700"/></div>
-
 
 <div align="center"> Here is an example taking 8x as the factor for the red channel, 4x factor for the green channel and 2x for the blue channel.</div>
 
-
+<div align="center"> <img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/RGBbands1.jpg" width= 250/></div>
+<div align="center"> <img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/RGBbands1.jpg2" width= 250/></div>
