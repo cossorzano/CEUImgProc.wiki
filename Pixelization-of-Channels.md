@@ -14,3 +14,5 @@ Here is an example taking 8x as the factor for the red channel, 4x factor for th
 
 
 **gif 2** 
+<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/Pixelization.gif" alt=" " width= 300"/></div>
+
