@@ -37,9 +37,11 @@ To define the new plane on that specific  value, a matrix called vertices, has b
 
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/color_plane.png" alt=" " width= 500"/></div>
 
+***
+
 
 **DEMOSTRATION OF HOW IT WORKS:**
 
-***
+
 
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/cc.gif" alt=" " width= 600"/></div>
