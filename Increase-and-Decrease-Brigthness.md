@@ -15,7 +15,7 @@ If you move the slider in the upward direction, it is seen as the brightness val
 The same is true for the other two channels (green and blue).
 In the gif attached bellow you can see how the image changes according to the different combinations of brightness in the different channels.
 
-![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/VideoIDBrightness1.gif)
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/VideoIDBrigthness2mp4.gif)
 
 
 
