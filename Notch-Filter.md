@@ -25,4 +25,11 @@ During the execution of the app, it is important to understand several things:
 
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/FT2_recortada.png)
 
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/FT3_recortada.png)
+
+
+It is not going to be necessary to take all the points of the whole image. With taking the points that belong to one half of the image is enough. This is because the application will select the complementary ones (look the selected points in the previous images)
+
+Below are two videos of how these two images that were previously discussed are filtered:
+
 
