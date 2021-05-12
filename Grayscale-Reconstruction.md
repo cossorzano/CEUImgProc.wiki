@@ -20,9 +20,10 @@ Moving on to the description and explanation of the elements present in the wind
 
 *  Two sliders: _Noise Slider_ and _Structuring Element Slider_ whose functionality has already been explained.
 * _Independent Figure button_: shows the reconstructed grayscale image in an independent figure allowing the user its exportation.
-<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/GrayRecons_Button_mmsan.jpg" alt="Grayscale Reconstruction Algorithm Figure" width= 400"/></div>
+<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/GrayRecons_ButtonF_mmsan.jpg" alt="Grayscale Reconstruction Algorithm Figure" width= 400"/></div>
 
 
+<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/GrayRecons_fallo_mmsan.gif" alt="Grayscale Reconstruction Algorithm Figure" width= 400"/></div>
  
 Lastly there are some important factors to consider that arose during the implementation of the tool:
 * SE must be of type flat disk `SE = strel ('disk', valueH, valueH)` (being `valueH`  the value selected with the Structuring Element Slider). This slider can only be 0, 4, 6 or 8, otherwise the `strel()` function could not be used.
