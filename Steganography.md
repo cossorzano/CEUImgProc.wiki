@@ -40,3 +40,7 @@ Observe the diffrence between hidden 3 bits vs 7 bits:
 7 bits:
 
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/7bitStegoImage.PNG)
+
+Youtube video tutorial of the practice:
+https://youtu.be/AGnX7xV0Hok
+
