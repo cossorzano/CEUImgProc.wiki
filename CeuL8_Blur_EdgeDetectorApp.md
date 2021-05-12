@@ -32,7 +32,7 @@ So the resulting code for MATLAB for a grayscale image (I) of r rows and c colum
     padded_I(hrorig:hrorig+r-1,hcorig:hcorig+c-1)= I
     output_I=zeros(r,c);
     window=ones(value,value);
-    size=value*value;
+    l=value*value;
     summatory=0;
     for i=rpad+1:rpad+r-1
 		    for j=cpad+1:cpad+c-1
@@ -42,7 +42,7 @@ So the resulting code for MATLAB for a grayscale image (I) of r rows and c colum
 		                         summatory=summatory+ neighbourhood(v,w);
 	                             end
                             end
-                            output_I(i-rpad,j-cpad)=round(summatory/size);
+                            output_I(i-rpad,j-cpad)=round(summatory/l);
                             summatory=0;
                 end
     end
@@ -111,3 +111,5 @@ So the resulting code for MATLAB for a grayscale image (I) of r rows and c colum
     end
 
 This will be an example of the usability of the edge detector functionality of a colour image in all directions:
+
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/edgedet.gif)
