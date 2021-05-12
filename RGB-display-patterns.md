@@ -16,4 +16,4 @@ Finally, the third and last option adds speckle noise to the image, and computes
 
 ![](https://github.com/cossorzano/CEUImgProc/blob/0dd49549030b1482956e4fb03dde7fc6d7c1698e/wikiImages/MATLAB-App-2021-05-12-20-19-08.gif)
 ![](https://github.com/cossorzano/CEUImgProc/blob/0dd49549030b1482956e4fb03dde7fc6d7c1698e/wikiImages/speckle_TIBP2.jpg)
-Thanks to that, we can see the images with different kinds of nise added to them, as well as useful information such as the histograms, autocorrelation and PDS
+Thanks to that, we can see the images with different kinds of nise added to them, as well as useful information such as the histograms, autocorrelation and PDS of any image we want
