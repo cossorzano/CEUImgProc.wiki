@@ -10,5 +10,8 @@ Here’s a Close up comparison of the original image compared to a JPEG image at
 
 <div align="center">Close up comparison of the original image to the JPEG image at 10% quality 
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/comparison1.PNG" width= 700"/></div>
+
+***
+
 <div align="center">Close up comparison of the original image to the KPEG image at 25% quality
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/comparison2.PNG" width= 700"/></div>
