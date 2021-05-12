@@ -26,17 +26,18 @@ To obtain the values of CMY from the RGB, it can be applied the following formul
 
 
 This is the interface of the application:
- LINK 6
+![Link6](https://github.com/cossorzano/CEUImgProc/blob/03f03b005a2a62f474fd3ab3b157c0a1bd328d4e/wikiImages/Hec6.png)
 
 
 This is the figure after executing with the CMYK button pressed:
 
 
-LINK 7
+
+![Link7](https://github.com/cossorzano/CEUImgProc/blob/03f03b005a2a62f474fd3ab3b157c0a1bd328d4e/wikiImages/Hec7.png)
 
 This is the figure after executing with the RGB button pressed:
 
-LINK 8
+![Link 8](https://github.com/cossorzano/CEUImgProc/blob/03f03b005a2a62f474fd3ab3b157c0a1bd328d4e/wikiImages/Hec8.png)
 
 
 The code for computing the CMYK is the following:
