@@ -4,7 +4,7 @@ The user must select if the desired pixelated image has all bands equal or R, G 
 •	If the first option from the drop-down menu is selected, the then the factor by which the image must be pixelated is chosen from the radio button options: 2x, 4x, 8x, 16x. After clicking execute, a new window will appear with the resultant image, which is the original image pixelated by that factor.
 This are the 2x, 4x, 8x and 16 resultant images taking  “fluorescenceCells.jpg” as the original image.
 
-** gif 1**
+<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/Pixelization.gif" alt=" " width= 700"/></div>
 
 *** aqui va foto original + fotos 2x 4x 8x y 16x***
 
@@ -13,6 +13,5 @@ This are the 2x, 4x, 8x and 16 resultant images taking  “fluorescenceCells.jpg
 Here is an example taking 8x as the factor for the red channel, 4x factor for the green channel and 2x for the blue channel
 
 
-**gif 2** 
-<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/Pixelization.gif" alt=" " width= 700"/></div>
+<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/Pixelization%202.gif" alt=" " width= 700"/></div>
 
