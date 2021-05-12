@@ -26,13 +26,17 @@ The steps that the algorithm follows are:
 	4)Convolve the image and the window, moving the window for centring the central pixel of the window at each pixel. As zero-padding has been performed at the image, the for loop that point each pixel of I starts at pixel (rpad+1,cpad+1) up to (rpad+r-1,cpad+c-1).
 	5)At each pixel (i,j), the output image value at (i,j) will be the average of that pixels and the neighbours’ pixels taken with the window. (for a colour image, perform this step for the 3 channels). 
 
-So the resulting code for MATLAB for a grayscale image (I) of r rows and c columns, and value the number specified by the user,  will be (for a colour image, same code for each band):
+So the resulting code for MATLAB for a grayscale image (I) of "r" rows and "c" columns, and "value" the number specified by the user,  will be (for a colour image, same code for each band):
 
+    window=ones(value,value);
+    l=value*value;
+    cpad=floor(value/2);
+    rpad=floor(value/2);
+    hcorig=cpad+1;
+    hrorig=rpad+1;
     padded_I= zeros(r+2*rpad,c+2*cpad);
     padded_I(hrorig:hrorig+r-1,hcorig:hcorig+c-1)= I
     output_I=zeros(r,c);
-    window=ones(value,value);
-    l=value*value;
     summatory=0;
     for i=rpad+1:rpad+r-1
 		    for j=cpad+1:cpad+c-1
@@ -87,21 +91,25 @@ For performing the edge detection functionality, the app also applies a moving w
 The steps that the algorithm follows are:
 
         1-4) Same steps that Blur
-	    5) At each pixel (i,j), the output image value at (i,j) will be the multiplication each pixel (I_padded(v,w)) of the neighbourhood (taken with the window) with the corresponding matrix weight (H(v,w)).
-        For a colour image, perform this step for the 3 channels.
+	    5) At each pixel (i,j), the output image value at (i,j) will be the multiplication of each pixel (I_padded(v,w)) of the neighbourhood (taken with the window) with the corresponding matrix weight (H(v,w)).
+        For a colour image, perform this step for the 3 channels. The output image should be converted to grayscale and adjust the intensity values of the pixels in order to observe better the edges.
 
-So the resulting code for MATLAB for a grayscale image (I) of r rows and c columns, and for all directions detector,  will be (for a colour image, same code for each band):
+So the resulting code for MATLAB for a grayscale image (I) of "r" rows and "c" columns, and for all directions detector,  will be (for a colour image, same code for each band):
 
+    window=[-1,-1,-1;-1,8,-1;-1,-1,-1];
+    cpad=floor(3/2);
+    rpad=floor(3/2);
+    hcorig=cpad+1;
+    hrorig=rpad+1;
     padded_I= zeros(r+2*rpad,c+2*cpad);
     padded_I(hrorig:hrorig+r-1,hcorig:hcorig+c-1)= I
     output_I=zeros(r,c);
-    window=[-1,-1,-1;-1,8,-1;-1,-1,-1];
     summatory=0;
     for i=rpad+1:rpad+r-1
 		    for j=cpad+1:cpad+c-1
 			        neighbourhood=padded_I(i-rpad:i+rpad,j-cpad:j+rpad);	
-                            for v=1:value
-	                             for w=1:value
+                            for v=1:3
+	                             for w=1:3
 		                         summatory=summatory+(neighbourhood(v,w)*window(v,w));
 	                             end
                             end
