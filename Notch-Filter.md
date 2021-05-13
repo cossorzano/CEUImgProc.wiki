@@ -10,6 +10,7 @@ The Notch filter is characterized by rejecting a given frequency, between the up
 8.	Take the ifftshift of M. 
 9.	For each band, k, of the image let Gk = Fk .*M. 
 10.	Then the noise-reduced image is: J = real(ifft2(G)).
+
 This app is going to do all those things and manages to filter out the noise. The Notch filter will then be applied to these two images. These images are noisy, and the goal is to remove it using that filter.
 
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/Image%20with%20noise.jpeg) 
