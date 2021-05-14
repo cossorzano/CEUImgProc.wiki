@@ -35,11 +35,11 @@ When the low-pass filter is selected, the filtration is done following the gener
 > IMPULSE RESPONSE FEATURES
 
 * Module in Log Scale
-<img src="https://github.com/cossorzano/CEUImgProc/blob/17934e68a680c63c3f943d93af21dbca14714839/wikiImages/LPimpulseLOG.jpg" width="900" height="300">
+<img src="https://github.com/cossorzano/CEUImgProc/blob/7a9c0d7b4c567b6eaa5abd94b9c8b2e9ddb354bf/wikiImages/LPimpulse_LOG.jpg" width="900" height="300">
 
 
 * Module in Linear Scale
-<img src="https://github.com/cossorzano/CEUImgProc/blob/17934e68a680c63c3f943d93af21dbca14714839/wikiImages/LPimpulse.jpg" width="900" height="300">
+<img src="https://github.com/cossorzano/CEUImgProc/blob/7a9c0d7b4c567b6eaa5abd94b9c8b2e9ddb354bf/wikiImages/LPimpulse_linear.jpg" width="900" height="300">
 
 
 
@@ -54,7 +54,7 @@ In another hand, when the high-pass filter is selected, it is computing the inve
 
 > IMPULSE RESPONSE FEATURES
 
-<img src="https://github.com/cossorzano/CEUImgProc/blob/17934e68a680c63c3f943d93af21dbca14714839/wikiImages/HPimpulse.jpg" width="900" height="300">
+<img src="https://github.com/cossorzano/CEUImgProc/blob/7a9c0d7b4c567b6eaa5abd94b9c8b2e9ddb354bf/wikiImages/HPimpulse.jpg" width="900" height="300">
 
 
 ### BAND-PASS FILTER
@@ -67,7 +67,7 @@ Finally, for computing the band-pass filter image zero-padding has been applied 
 
 > IMPULSE RESPONSE FEATURES
 
-<img src="https://github.com/cossorzano/CEUImgProc/blob/17934e68a680c63c3f943d93af21dbca14714839/wikiImages/BPimpulse.jpg" width="900" height="300">
+<img src="https://github.com/cossorzano/CEUImgProc/blob/7a9c0d7b4c567b6eaa5abd94b9c8b2e9ddb354bf/wikiImages/BPimpulse.jpg" width="900" height="300">
 
 
 
@@ -75,4 +75,4 @@ Finally, for computing the band-pass filter image zero-padding has been applied 
 
 > SHORT APPLICATION DEMO
 
-![](https://github.com/cossorzano/CEUImgProc/blob/b85d2cf31d4d2281244e76f889f7cb837ccd5d10/wikiImages/GaussianFilterDemo.gif)
+![](https://github.com/cossorzano/CEUImgProc/blob/7a9c0d7b4c567b6eaa5abd94b9c8b2e9ddb354bf/wikiImages/GaussianFilterDemo.gif)
