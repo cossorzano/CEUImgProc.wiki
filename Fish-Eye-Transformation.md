@@ -1,4 +1,4 @@
-This Tool for the Image Processing Application allows the user to use a Fish-Eye Transformation on an image, and save it on its computer. The Tool also allows to load multiple images to transform in its own menu, so there is no need to go back to the App menu.
+This Tool for the Image Processing Application allows the user to use a Fish-Eye Transformation on an image, and save it on its computer. The Tool also allows to transform multiple images in its own menu, but the user should load the set of images to transform prior to enter the tool.
 
 **FISH-EYE TRANSFORMATION**
 
@@ -45,8 +45,8 @@ It is worth noticing that the further you go the the corners of the image, the m
 
 **DEMO**
 
-To properly use this tool, the user first has to load an image on the Application Menu, and then select the Fish-Eye tool. The selected image will be displayed on the tool screen, waiting for the user to write a name to save the transformation image. THIS IS MANDATORY TO TRANSFORM THE IMAGE, otherwise the button to transform will remain disabled.
+To properly use this tool, the user first has to load an image on the Application Menu, and then select the Fish-Eye tool. The selected image will be displayed on the tool screen, as well as in the drop down menu. If more than one image is loaded, the latest image will be the one to be shown, but the user can access the list of loaded images from the drop down menu.
 
-The image that is going to be transformed is not only displayed in the screen, its name also appears below it, so the user knows with certainty which image is being transformed. Once the button is enabled, and pressed, the transformed image will appear on the tool screen after a short waiting time. The image will be saved in a png format under the name "[name].png".
+Once the image to be transformed is selected, the user may press the transform button to get the transformed image, which will be displayed in the tool screen after a short delay. The user may select another image from the drop down menu, and the image of the tool will be updated to the selected image.
+After the first transformation has been done, the export button will be enabled, so the user can push it to create a figure of the transformation, in case it is needed elsewhere.
 
-If the user wants to transform other images, the tool includes a loading menu for the user to load more images to transform. This has been done so that the user does not need to return to the Application Main Menu to laod new images, making a more user-friendly approach.
