@@ -12,9 +12,9 @@ This type of filters are usually use to get rid of noise. Here we can see an exa
 
 When the application is selected we will see:
 * Input image
-* Slider: using this slider we are able to choose the size of the neighbourhood that we want to be used by the filter.
+* Slider: using this slider we are able to choose the size of the neighborhood that we want to be used by the filter.
 
-
+![exectue](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/CMF_rvr.png)
 ###  Input Image
 ![Input](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/clown.jpg)
 
