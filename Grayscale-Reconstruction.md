@@ -29,6 +29,7 @@ It is important to note that there are cases when the noise level is very high, 
 Lastly there are some important factors to consider that arose during the implementation of the tool:
 * SE must be of type flat disk `SE = strel ('disk', valueH, valueH)` (being `valueH`  the value selected with the Structuring Element Slider). This slider can only be 0, 4, 6 or 8, otherwise the `strel()` function could not be used.
 * In order to implement the 5th step of the Grayscale Reconstruction Algorithm, it is necessary to program a loop that repeats the steps from the second until J (minimum between the Noisy Image and the dilated T) is equal to T (Noisy Image opened), what wpuld mean that the reconstructed grayscale image (J) has been found.
+
 * The function for grayscale image reconstruction is called for each of the image channels to make a great reconstruction. and then the final image (J) is shown.
 * The time it takes for the algorithm to return the reconstructed image is proportional to the size of the image, thats why I have chosen a small one (the rabbit) to explain how it works.
 * To implement the Noisy Image I have choosen the salt and pepper, which depends from the probablity selected by the user and the original image. `app.Inoisy = imnoise(app.I,'salt & pepper', prob);`
