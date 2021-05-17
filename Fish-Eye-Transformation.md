@@ -50,3 +50,4 @@ To properly use this tool, the user first has to load an image on the Applicatio
 Once the image to be transformed is selected, the user may press the transform button to get the transformed image, which will be displayed in the tool screen after a short delay. The user may select another image from the drop down menu, and the image of the tool will be updated to the selected image.
 After the first transformation has been done, the export button will be enabled, so the user can push it to create a figure of the transformation, in case it is needed elsewhere.
 
+![](FishEyeDemo.gif)
