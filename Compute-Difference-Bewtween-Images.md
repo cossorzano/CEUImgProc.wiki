@@ -1,4 +1,4 @@
-This Tool for the Image Processing Application allows the user to compute de difference between 2 images, in 4 different ways. It also allows to load several images to compute multiple differentiation images.
+This Tool for the Image Processing Application allows the user to compute de difference between 2 images, in 4 different ways. It also allows to change the parent image I and the second image J to compute the differences.
 
 **IMAGE DIFFERENCE**
 
@@ -78,6 +78,6 @@ The final method computes the quadratic difference, in which we simply square th
 
 **DEMO**
 
-The tool shows the image result of pressing one of the four buttons that have each of the methods. It is mandatory to load another image in order to compute the image. For that purpose, the same menu as in the app has been implemented, in which you can load another image to make the difference.
+The tool shows the image result of pressing one of the four buttons that have each of the methods. The user may load as many images as needed, and inside the tool, you can choose which images are going to be used in the differentiation.
 
-Once the second image has been loaded, simply push any button to get the desired image. You may check the dynamic range checkbox if you wish to have the maximum dynamic range
+Once the second image has been selected, simply push any button to get the desired image. You may check the dynamic range checkbox if you wish to have the maximum dynamic range
