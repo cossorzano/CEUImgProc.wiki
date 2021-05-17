@@ -22,7 +22,7 @@ Moving on to the description and explanation of the elements present in the wind
 * _Independent Figure button_: shows the reconstructed grayscale image in an independent figure allowing the user its exportation.
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/GrayscaleRecons_indep.image_mmsan.jpg" alt="Grayscale Reconstruction Algorithm Figure" width= 400"/></div>
 
-It is important to note that there are cases when the noise level is very high, that if a large SE is also selected, the reconstructed image could appear in black, the reason is that when performing the Grayscale Reconstruction Algorithm with that data, there is a point where the J becomes constant.
+It is important to note that there are cases when the noise level is very high, that if a large SE is also selected, the reconstructed image could appear in black, the reason is that when performing the Grayscale Reconstruction Algorithm with that data, there is a point where the J becomes constant. It can also apper in just one color (as in example below which is red), because the grayscale reconstruction in the other channels is constant so they are black, and only the red channel has a value.
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/GrayRecons_fallo_mmsan.gif" alt="Grayscale Reconstruction Algorithm Figure" width= 500"/></div>
  
 Lastly there are some important factors to consider that arose during the implementation of the tool:
