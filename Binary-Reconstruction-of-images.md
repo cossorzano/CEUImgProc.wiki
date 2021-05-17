@@ -25,7 +25,7 @@ Binary reconstruction App representation:
 
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/binReconstruction%20image.jpg" alt="Original image " width= 300"/></div>
 
-<div align="center"><img src=https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/rgb-pascua-7630479.jpg" alt="Original image " width= 300"/></div>
+![Bunny](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/rgb-pascua-7630479.jpg)
 
 
 -The noisy image generation (video):
@@ -41,7 +41,7 @@ Binary reconstruction App representation:
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/noisy%20image.PNG" alt="Noisy image " width= 300"/></div>
 
 
-<div align="center"><img src=https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/saltpepper.PNG" alt="Original image " width= 300"/></div>
+![NoisyBunny](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/saltpepper.PNG)
 
 
 -The reconstruction image obtention using the algorithm (video):
@@ -50,11 +50,11 @@ Binary reconstruction App representation:
 
 ![BunnyReconstruction](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/gifParte2.gif)
 
+
 -The reconstructed image:
 
 
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/reconstructedimage.PNG" alt="Reconstructed image " width= 300"/></div>
 
-<div align="center"><img src=https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/reconstructed.PNG" alt="Original image " width= 300"/></div>
-
+![BunnyReconstructed](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/reconstructed.PNG)
 
