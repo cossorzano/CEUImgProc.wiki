@@ -3,7 +3,7 @@ In order to do this, the high frequencies are extracted via a high pass filter a
 Alpha can be controlled via a slider:
 
 
-The linear and quadratically sharpened images will be outputted in a figure when the **Export** button is pressed. 
+The linear and quadratically sharpened images will be outputted in two separate figures when the **Export** button is pressed. 
 The slider will respond automatically, showing a preview of the results.
 
 The equation for the direct linear and quadratic enhancements is: 
