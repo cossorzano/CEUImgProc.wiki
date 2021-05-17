@@ -14,8 +14,8 @@ It is important to note that the image altered with noise will not appear until 
 
 Moving on to the description and explanation of the elements present in the window:
 - _Original Image_: only shows the image selected by the user.
-- _Noisy Image_: an image already altered from the original is shown, as noise is added and it is still in color. This amount of noise is decided by the user through the _Noise Slider_. Then the matlab function `imnoise()`, of type gaussian, is called to add that value chosen to the original image.
-- _Gray Reconstructed Image_: a reconstructed image is shown, starting from the Noisy Image. Using the _Structuring Element Slider_, the user can indicate the SE value. After having all the data to perform the reconstruction, a programmed function that will implement the Grayscale Reconstruction Algorithm is called. 
+- _Noisy Image_: an image already altered from the original is shown, as noise is added and it is still in color. This amount of noise is decided by the user through the _Noise Slider_. Then the matlab function `imnoise()`, of type salt and pepper, is called to add that value chosen to the original image.
+- _Gray Reconstructed Image_: a reconstructed image is shown, starting from the Noisy Image. Using the _Structuring Element Slider_, the user can indicate the SE value. After having all the data to perform the reconstruction, a programmed function that will implement the Grayscale Reconstruction Algorithm is called for each image channel. 
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/GrayscaleReconsALG_mmsan.jpg" alt="Grayscale Reconstruction Algorithm Figure" width= 400"/></div>
 
 *  Two sliders: _Noise Slider_ and _Structuring Element Slider_ whose functionality has already been explained.
@@ -28,5 +28,7 @@ It is important to note that there are cases when the noise level is very high, 
 Lastly there are some important factors to consider that arose during the implementation of the tool:
 * SE must be of type flat disk `SE = strel ('disk', valueH, valueH)` (being `valueH`  the value selected with the Structuring Element Slider). This slider can only be 0, 4, 6 or 8, otherwise the `strel()` function could not be used.
 * In order to implement the 5th step of the Grayscale Reconstruction Algorithm, it is necessary to program a loop that repeats the steps from the second until J (minimum between the Noisy Image and the dilated T) is equal to T (Noisy Image opened), what wpuld mean that the reconstructed grayscale image (J) has been found.
+* The function for grayscale image reconstruction is called for each of the image channels to make a great reconstruction. and then the final image (J) is shown.
+
 
 
