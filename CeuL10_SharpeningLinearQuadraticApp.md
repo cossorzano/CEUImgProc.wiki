@@ -14,6 +14,6 @@ Quadratic: ![](https://i.gyazo.com/1025e5eb5fbf3b6a3ad4b26564200e93.png)
 
 A demo of its use is shown below: 
 
-![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/demotdi.gif)
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/videoTDI.gif)
 
 
