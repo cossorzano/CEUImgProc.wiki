@@ -1,9 +1,10 @@
 This tool sharpens the image linearly and quadratically.
 In order to do this, the high frequencies are extracted via a high pass filter and summed to the original image. These high frequencies are multiplied by alpha, which is a constant between 0 and 1 before being summed to the original image. This way, the user has control over how much sharpened the image gets (higher alpha will yield a stronger sharpening).
 Alpha can be controlled via a slider:
-(video)
 
-The linear and quadratically sharpened images will be outputted in a figure, next to the original image. 
+
+The linear and quadratically sharpened images will be outputted in a figure when the **Export** button is pressed. 
+The slider will respond automatically, showing a preview of the results.
 
 The equation for the direct linear and quadratic enhancements is: 
 
