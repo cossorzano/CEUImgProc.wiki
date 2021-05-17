@@ -5,10 +5,10 @@ This tool starts from an image selected by the user, which appears in the upper 
 There are a few steps to get the correct reconstruction:
 1. A white box is observed in the lower left area of the window, which is where the original image with added noise will be shown. This noise is chosen by the user by moving the noise slider on the left. 
 It is important to note that the image altered with noise will not appear until that slider is moved.
-<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/GrayRecons_Noise_mmsan.gif" alt="Noisy explanation" width= 500"/></div>
+<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/GrayRecons_noisy_mmsan.gif" alt="Noisy explanation" width= 500"/></div>
 
 2. In the right box with the title Reconstructed Image will appear the final image after having been grayscale recontructed. Which won't be shown, if the SE slider is not changed, as in the Noisy Image.
-<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/GrayRecons_reconstructed_mmsan.gif" alt="Noisy explanation" width= 500"/></div>
+<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/GrayRecons_reconstruction_mmsan.gif" alt="Noisy explanation" width= 500"/></div>
 
 **Is important to follow this steps or the images will not be shown.**
 
@@ -23,7 +23,7 @@ Moving on to the description and explanation of the elements present in the wind
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/GrayscaleRecons_indep.image_mmsan.jpg" alt="Grayscale Reconstruction Algorithm Figure" width= 400"/></div>
 
 It is important to note that there are cases when the noise level is very high, that if a large SE is also selected, the reconstructed image could appear in black, the reason is that when performing the Grayscale Reconstruction Algorithm with that data, there is a point where the J becomes constant. It can also apper in just one color (as in example below which is red), because the grayscale reconstruction in the other channels is constant so they are black, and only the red channel has a value.
-<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/GrayRecons_fallo_mmsan.gif" alt="Grayscale Reconstruction Algorithm Figure" width= 500"/></div>
+<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/GrayRecons_fallos_mmsan.gif" alt="Grayscale Reconstruction Algorithm Figure" width= 500"/></div>
  
 Lastly there are some important factors to consider that arose during the implementation of the tool:
 * SE must be of type flat disk `SE = strel ('disk', valueH, valueH)` (being `valueH`  the value selected with the Structuring Element Slider). This slider can only be 0, 4, 6 or 8, otherwise the `strel()` function could not be used.
