@@ -14,7 +14,7 @@ It is important to note that the image altered with noise will not appear until 
 
 Moving on to the description and explanation of the elements present in the window:
 - _Original Image_: only shows the image selected by the user.
-- _Noisy Image_: an image already altered from the original is shown, as it is converted to a gray scale image, by implementing the matlab function `rgb2gray()` and noise is added. This amount of noise is decided by the user through the _Noise Slider_. Then the matlab function `imnoise()`, of type salt and pepper, is called to add that value chosen to the grayscale image.
+- _Noisy Image_: an image already altered from the original is shown, as noise is added and it is still in color. This amount of noise is decided by the user through the _Noise Slider_. Then the matlab function `imnoise()`, of type gaussian, is called to add that value chosen to the original image.
 - _Gray Reconstructed Image_: a reconstructed image is shown, starting from the Noisy Image. Using the _Structuring Element Slider_, the user can indicate the SE value. After having all the data to perform the reconstruction, a programmed function that will implement the Grayscale Reconstruction Algorithm is called. 
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/GrayscaleReconsALG_mmsan.jpg" alt="Grayscale Reconstruction Algorithm Figure" width= 400"/></div>
 
