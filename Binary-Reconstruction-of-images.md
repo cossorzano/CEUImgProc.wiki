@@ -25,7 +25,8 @@ Binary reconstruction App representation:
 
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/binReconstruction%20image.jpg" alt="Original image " width= 300"/></div>
 
-![Bunny](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/rgb-pascua-7630479.jpg)
+<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/rgb-pascua-7630479.jpg" alt="Original image " width= 300"/></div>
+
 
 
 -The noisy image generation (video):
