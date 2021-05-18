@@ -1,7 +1,7 @@
 
-This app applies for morphology operations to Grayscale Images: Dilation, Erosion, Opening and Closing.
+This app applies for morphology operations to Grayscale and Colour Images: Dilation, Erosion, Opening and Closing.
 
-In order to perform these operations, a Structuring Element must be employed. It is a shape, used to probe or interact with a given image, with the purpose of drawing conclusions on how this shape fits or misses the shapes in the image. It is represented as a matrix with logical values (1 o 0) that identifies the pixel of the image that is being processed and defines the neighborhood used in the processing of each pixel. To performed these morphology operations,  the Structuring Element is used as a moving window throw all the pixels of the grayscale image. 
+In order to perform these operations, a Structuring Element must be employed. It is a shape, used to probe or interact with a given image, with the purpose of drawing conclusions on how this shape fits or misses the shapes in the image. It is represented as a matrix with logical values (1 o 0) that identifies the pixel of the image that is being processed and defines the neighborhood used in the processing of each pixel. To performed these morphology operations,  the Structuring Element is used as a moving window throw all the pixels of the image (in colour image, for all the 3 bands). 
 
 The shape of this Structuring Element is introduced by the user as well as the size of it, where the possible shapes are:
 
@@ -46,11 +46,11 @@ The shape of this Structuring Element is introduced by the user as well as the s
 
 ### Dilation
 
-The grayscale dilation of an image involves assigning to each pixel, the maximum value found over the neighbourhood of the structuring element. The dilated value of a pixel x is the maximum value of the image in the neighbourhood defined by the SE when its origin is at x:
+The dilation of an image involves assigning to each pixel, the maximum value found over the neighbourhood of the structuring element. The dilated value of a pixel x is the maximum value of the image in the neighbourhood defined by the SE when its origin is at x:
 
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/dilation.png)
 
-The MATLAB code that performs dilation, being “shape” the argument that define the shape of the Structuring Element, and “s” its size, for an Image of r rows an c columns:
+The MATLAB code that performs dilation, being “shape” the argument that define the shape of the Structuring Element, and “s” its size, for an Image of r rows an c columns (for a colour image, same procees for the 3 bands):
 
     se=strel(shape,s); %creates the Structuring Element
     nh=se.Neighborhood;
@@ -83,11 +83,12 @@ An example of Dilation for a 10 radius disk-shaped Structuring Element:
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/dilation_v.gif)
 
 ### EROSION
-The grayscale erosion of an image involves assigning to each pixel, the minimum value found over the neighbourhood of the structuring element. The eroded value of a pixel x is the minimum value of the image in the neighbourhood defined by the SE when its origin is at x:
+The erosion of an image involves assigning to each pixel, the minimum value found over the neighbourhood of the structuring element. The eroded value of a pixel x is the minimum value of the image in the neighbourhood defined by the SE when its origin is at x:
+
 
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/erosion.png)
 
-The MATLAB code that performs erosion, being “shape” the argument that define the shape of the Structuring Element, and “s” its size, for an Image of r rows an c columns:
+The MATLAB code that performs erosion, being “shape” the argument that define the shape of the Structuring Element, and “s” its size, for an Image of r rows an c columns (for a colour image, same procees for the 3 bands):
 
     se=strel(shape,s); %creates the Structuring Element
     nh=se.Neighborhood;
@@ -124,7 +125,7 @@ An example of Erosion for distance=10 of a diamond-shaped Structuring Element:
 
 ### Opening
 
-The grayscale opening of an image involves performing a grayscale erosion, followed by grayscale dilation. The opened value of a pixel is the maximum of the minimum value of the image in the neighborhood defined by the SE
+The opening of an image involves performing a grayscale erosion, followed by grayscale dilation. The opened value of a pixel is the maximum of the minimum value of the image in the neighborhood defined by the SE
 
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/opening.png)
 
@@ -134,7 +135,7 @@ An example of Opening for distance=9 of a octagon-shaped structuring element:
 
 ### Closing
 
-The grayscale closing of an image involves performing a grayscale dilation, followed by grayscale erosion.
+The closing of an image involves performing a grayscale dilation, followed by grayscale erosion.
 
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/closing.png)
 
