@@ -4,17 +4,36 @@ After opening the teacher's app menu, and selecting an image, we navigate throug
 
 The first option allows us to add gaussian noise to an image multiple times, and the computes the histogram, the autocorrelation and the PDS of the output image
 
-![](https://github.com/cossorzano/CEUImgProc/blob/d2c77cf7ab047e232574ed67eec59a7ede5ae190/wikiImages/MATLAB-App-2021-05-12-14-02-19.gif)
+![](https://github.com/cossorzano/CEUImgProc/blob/dd7ddcdd76bf71cc21449f28be030d945b236868/wikiImages/imhist_gaussian.jpg)
 
-![](https://github.com/cossorzano/CEUImgProc/blob/d2c77cf7ab047e232574ed67eec59a7ede5ae190/wikiImages/gaussian_TIBp2.jpg)
+
+
+![](https://github.com/cossorzano/CEUImgProc/blob/dd7ddcdd76bf71cc21449f28be030d945b236868/wikiImages/MATLAB-App-2021-05-18-19-58-37.gif)
+![](https://github.com/cossorzano/CEUImgProc/blob/dd7ddcdd76bf71cc21449f28be030d945b236868/wikiImages/2D_autocorr_gaussian.jpg)
+![](https://github.com/cossorzano/CEUImgProc/blob/dd7ddcdd76bf71cc21449f28be030d945b236868/wikiImages/3D_autocorr_gaussian.jpg)
+![](https://github.com/cossorzano/CEUImgProc/blob/dd7ddcdd76bf71cc21449f28be030d945b236868/wikiImages/2D_PSD_gaussian.jpg)
+![](https://github.com/cossorzano/CEUImgProc/blob/dd7ddcdd76bf71cc21449f28be030d945b236868/wikiImages/3D_PSD_gaussian.jpg)
 
 The second option allows for the same options, but adds salt and pepper noise to the image instead of Gaussian
 
-![](https://github.com/cossorzano/CEUImgProc/blob/0dd49549030b1482956e4fb03dde7fc6d7c1698e/wikiImages/MATLAB-App-2021-05-12-20-18-46.gif)
-![](https://github.com/cossorzano/CEUImgProc/blob/0dd49549030b1482956e4fb03dde7fc6d7c1698e/wikiImages/saltpepper_TIBP2.jpg)
+
+![](https://github.com/cossorzano/CEUImgProc/blob/dd7ddcdd76bf71cc21449f28be030d945b236868/wikiImages/MATLAB-App-2021-05-18-20-01-49.gif)
+
+
+![](https://github.com/cossorzano/CEUImgProc/blob/dd7ddcdd76bf71cc21449f28be030d945b236868/wikiImages/imhist_sp.jpg)
+![](https://github.com/cossorzano/CEUImgProc/blob/dd7ddcdd76bf71cc21449f28be030d945b236868/wikiImages/2D_autocorr_sp.jpg)
+![](https://github.com/cossorzano/CEUImgProc/blob/dd7ddcdd76bf71cc21449f28be030d945b236868/wikiImages/3D_autocorr_sp.jpg)
+![](https://github.com/cossorzano/CEUImgProc/blob/dd7ddcdd76bf71cc21449f28be030d945b236868/wikiImages/2D_PDS_sp.jpg)
+![](https://github.com/cossorzano/CEUImgProc/blob/dd7ddcdd76bf71cc21449f28be030d945b236868/wikiImages/3D_PSD_sp.jpg)
 
 Finally, the third and last option adds speckle noise to the image, and computes the same operations as the other two, showing the image, the histogram, the autocorrelation and the PDS
 
-![](https://github.com/cossorzano/CEUImgProc/blob/0dd49549030b1482956e4fb03dde7fc6d7c1698e/wikiImages/MATLAB-App-2021-05-12-20-19-08.gif)
-![](https://github.com/cossorzano/CEUImgProc/blob/0dd49549030b1482956e4fb03dde7fc6d7c1698e/wikiImages/speckle_TIBP2.jpg)
+![](https://github.com/cossorzano/CEUImgProc/blob/dd7ddcdd76bf71cc21449f28be030d945b236868/wikiImages/MATLAB-App-2021-05-18-20-03-59.gif)
+
+
+![](https://github.com/cossorzano/CEUImgProc/blob/dd7ddcdd76bf71cc21449f28be030d945b236868/wikiImages/imhist_speckle.jpg)
+![](https://github.com/cossorzano/CEUImgProc/blob/dd7ddcdd76bf71cc21449f28be030d945b236868/wikiImages/2D_autocorr_speckle.jpg)
+![](https://github.com/cossorzano/CEUImgProc/blob/dd7ddcdd76bf71cc21449f28be030d945b236868/wikiImages/3D_autocorr_speckle.jpg)
+![](https://github.com/cossorzano/CEUImgProc/blob/dd7ddcdd76bf71cc21449f28be030d945b236868/wikiImages/2D_PSD_speckle.jpg)
+![](https://github.com/cossorzano/CEUImgProc/blob/dd7ddcdd76bf71cc21449f28be030d945b236868/wikiImages/3D_PSD_speckle.jpg)
 Thanks to that, we can see the images with different kinds of nise added to them, as well as useful information such as the histograms, autocorrelation and PDS of any image we want
