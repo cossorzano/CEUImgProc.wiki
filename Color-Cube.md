@@ -12,7 +12,7 @@ To add the color to the 3D figure,  the function fill3 has been used, which crea
 
 In the design view, there are other buttons; enabling the user several options:
 
-* A value of c can be added on the Edit Field. The value wrote by the user is acquired, and divided by three, to know the specific value for the red, green and blue channel; since the value is c/3 the one that equivalue on the plane.
+* A value of c can be added with the slider. The value wrote by the user is acquired, and divided by three, to know the specific value for the red, green and blue channel; since the value is c/3 the one that equivalue on the plane.
 
 <div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/rgb.png" alt=" " width= 300"/></div>
 
