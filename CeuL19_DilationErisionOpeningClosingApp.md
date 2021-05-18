@@ -125,7 +125,7 @@ An example of Erosion for distance=10 of a diamond-shaped Structuring Element:
 
 ### Opening
 
-The opening of an image involves performing a grayscale erosion, followed by grayscale dilation. The opened value of a pixel is the maximum of the minimum value of the image in the neighborhood defined by the SE
+The opening of an image involves performing an erosion, followed by a dilation. The opened value of a pixel is the maximum of the minimum value of the image in the neighborhood defined by the SE
 
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/opening.png)
 
@@ -135,7 +135,7 @@ An example of Opening for distance=9 of a octagon-shaped structuring element:
 
 ### Closing
 
-The closing of an image involves performing a grayscale dilation, followed by grayscale erosion.
+The closing of an image involves performing a dilation, followed by an erosion.
 
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/closing.png)
 
