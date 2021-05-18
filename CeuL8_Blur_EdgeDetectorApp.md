@@ -92,7 +92,7 @@ The steps that the algorithm follows are:
 
         1-4) Same steps that Blur
 	    5) At each pixel (i,j), the output image value at (i,j) will be the multiplication of each pixel (I_padded(v,w)) of the neighbourhood (taken with the window) with the corresponding matrix weight (H(v,w)).
-        For a colour image, perform this step for the 3 channels. The output image should be converted to grayscale and adjust the intensity values of the pixels in order to observe better the edges.
+        For a colour image, perform this step for the 3 channels. The intensity values of the output image are adjusted (contrast is increased) in order to observe better the edges.
 
 So the resulting code for MATLAB for a grayscale image (I) of "r" rows and "c" columns, and for all directions detector,  will be (for a colour image, same code for each band):
 
@@ -118,6 +118,6 @@ So the resulting code for MATLAB for a grayscale image (I) of "r" rows and "c" c
                 end
     end
 
-This will be an example of the usability of the edge detector functionality of a colour image in all directions:
+This will be an example of the usability of the edge detector functionality in all directions:
 
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/edgedet.gif)
