@@ -37,4 +37,4 @@ To define the new plane on that specific  value, a matrix called vertices, has b
 
 
 
-<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/ccGif.gif" alt=" " width= 600"/></div>
+<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/CCGif.gif" alt=" " width= 600"/></div>
