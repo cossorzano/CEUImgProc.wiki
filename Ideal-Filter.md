@@ -26,6 +26,7 @@ In Image Processing, ILPF makes **blurring** results.
 
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/L9_IF_LPF%20(Mask).png)
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/L9_IF_LPF%20(PSD).png)
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/L9_IF_LPSB.png)
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/L9_IF_LPS.png)
 
 ## Ideal Highpass Filter 
@@ -42,15 +43,17 @@ In Image Processing, IHPF makes **sharpening** results.
 
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/L9_IF_HPF%20(Mask).png)
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/L9_IF_HPF%20(PSD).png)
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/L9_IF_HPFB.png)
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/L9_IF_HPF.png)
-
 
 ## Ideal Bandpass Filter 
 The implementation of an IBPF consists of, subtracting a filtered image of low pass of radio D2 from a filtered image of low pass of radio D1, where D2<D1
 
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/L9_IF_BPF%20(Mask).png)
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/L9_IF_BPF%20(PSD).png)
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/L9_IF_BPFB.png)
 ![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/L9_IF_BPF.png)
+
 
 Ideal Filters do not produce ideal results, a sharp cutoff in the frequency domain causes ringing in the spatial domain. This is due to the uncertainty relation, a small object in space has a large frequency extent and vice-versa.
 
