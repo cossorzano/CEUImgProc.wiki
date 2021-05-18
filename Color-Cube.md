@@ -22,20 +22,10 @@ To define the new plane on that specific  value, a matrix called vertices, has b
 ***
 
 
-<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/view_app.png" alt=" " width= 500"/></div>
-
-
-<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/gray_plane.png" alt=" " width= 300"/></div>
-
-
-***
-
-
-*  The user can also introduce different values for each color channel (r, g and b), and the resulting plane will be shown with the corresponding color shade for that values. The function patch has also been used to visualise the new plane in 3D with the new color resulting from the combination of the red, green and blue channels. The new color, we will be one of the the shades of the color cube since every color on the planar surface is a combination of r+g+b. 
+*  The user can also introduce different values for each color channel (r, g and b), and the resulting color will be shown for that values. The function patch has also been used to visualise the new plane in 3D with the new color resulting from the combination of the red, green and blue channels. The new color, we will be one of the the shades of the color cube since every color on the planar surface is a combination of r+g+b. 
 
 ------------------------------------------------
 
-<div align="center"><img src="https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/color_plane.png" alt=" " width= 500"/></div>
 
 ***
 
