@@ -82,4 +82,4 @@ The tool shows the image result of pressing one of the four buttons that have ea
 
 Once the second image has been selected, simply push any button to get the desired image. You may check the dynamic range checkbox if you wish to have the maximum dynamic range
 
-![DifferentiationDemo](https://github.com/cossorzano/CEUImgProc/blob/master/DIfferentiationDemo.gif)
+[[https://github.com/cossorzano/CEUImgProc/blob/master/DIfferentiationDemo.gif]]
