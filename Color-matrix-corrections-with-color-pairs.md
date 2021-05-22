@@ -12,19 +12,19 @@ When choosing 3, some labels and Edit fields will be displayed as shown in the i
 
 When the vectors are introduced they are taken to form the matrixes (I and J) A is calculated applying the following equation:
 
-https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/Equation_3x3.jpg
+[[https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/Equation_3x3.jpg]]
 
 And then an image with those changes is displayed
 
 
 If the user selects in the Dropdown the option "more than 3", appears an editable text field to introduce the number of vectors that are going to be introduced and then editable text fields will be created for the user to introduce the coordinates. All these vectors will be introduced to form a matrix (I or J)
 
-https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/create_edits.jpg
+[[https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/create_edits.jpg]]
 
 To calculate A is applied the following equation: (as I is not a square matrix for this case it is not possible to apply the same equation mentioned before)
 
-https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/Equation_N.jpg 
+[[https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/Equation_N.jpg]]
 
-Finally an image with those changes will be displayed.
+Finally, an image with those changes will be displayed.
 
 
