@@ -8,7 +8,7 @@ The user has the possibility to introduce 3 or more than 3 vectors pair. This is
 
 When choosing 3, some labels and Edit fields will be displayed as shown in the image (before this they are not visible -> this is done  setting the visibility off )
 
-https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/interface.jpg 
+[[https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/interface.jpg]]
 
 When the vectors are introduced they are taken to form the matrixes (I and J) A is calculated applying the following equation:
 
