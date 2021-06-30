@@ -12,4 +12,4 @@ Finally, the last image ask us to load the Murker´s Illusion image and then sho
 
 Here we have a little demo of how it works:
 
-![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/111OpticalIllusions_AlejandroDantart)
+![](https://github.com/cossorzano/CEUImgProc/blob/master/wikiImages/111OpticalIllusions_AlejandroDantart.gif)
